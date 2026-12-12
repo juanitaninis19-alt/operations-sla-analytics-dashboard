@@ -1,0 +1,1001 @@
+Ticket_ID,Created_At,Resolved_At,Priority,Category,Channel,Assigned_Team,Status,First_Response_Hours,Resolution_Hours,SLA_Target_Hours,SLA_Breached,Reopened,Customer_Satisfaction
+HD100773,2025-01-02 12:30:00,2025-01-03 20:03:10,Low,Network,Email,IT Support,Resolved,8.48,31.55,48,No,No,4.0
+HD100901,2025-01-02 13:30:00,2025-01-03 04:18:28,Medium,Account Access,Web Portal,Customer Operations,Resolved,1.82,14.81,24,No,No,4.0
+HD100381,2025-01-02 13:45:00,2025-01-03 11:38:35,Low,Software Issue,Web Portal,IT Support,Resolved,6.3,21.89,48,No,No,5.0
+HD100846,2025-01-02 15:15:00,2025-01-03 05:38:45,Medium,Hardware,Email,Customer Operations,Resolved,1.32,14.4,24,No,Yes,3.0
+HD100845,2025-01-02 21:45:00,2025-01-03 05:01:17,High,Data Request,Web Portal,Applications,Resolved,2.1,7.27,8,No,No,4.0
+HD100707,2025-01-03 15:00:00,2025-01-04 14:33:56,Low,Software Issue,Email,Customer Operations,Resolved,10.03,23.57,48,No,No,4.0
+HD100104,2025-01-03 16:15:00,2025-01-06 10:36:32,Low,Network,Email,Infrastructure,Resolved,5.9,66.36,48,Yes,No,4.0
+HD100575,2025-01-03 18:45:00,2025-01-05 03:04:24,Medium,Software Issue,Live Chat,IT Support,Resolved,4.53,32.32,24,Yes,No,3.0
+HD100465,2025-01-03 20:15:00,2025-01-04 05:29:24,High,Network,Email,IT Support,Resolved,1.16,9.24,8,Yes,No,4.0
+HD100303,2025-01-04 18:30:00,2025-01-06 21:53:58,Medium,Software Issue,Live Chat,Infrastructure,Resolved,2.53,51.4,24,Yes,Yes,5.0
+HD100801,2025-01-05 10:45:00,2025-01-05 15:54:57,Low,Account Access,Web Portal,Applications,Resolved,3.55,5.17,48,No,No,5.0
+HD100790,2025-01-05 14:15:00,2025-01-06 03:28:24,Medium,Network,Phone,Applications,Resolved,1.08,13.22,24,No,No,4.0
+HD100410,2025-01-06 11:15:00,2025-01-06 19:16:33,Low,Account Access,Email,Infrastructure,Resolved,6.42,8.03,48,No,No,3.0
+HD100889,2025-01-06 18:00:00,2025-01-07 09:43:15,High,Data Request,Web Portal,Customer Operations,Resolved,0.55,15.72,8,Yes,No,4.0
+HD100839,2025-01-06 18:45:00,2025-01-07 05:33:14,Medium,Billing,Email,Applications,Resolved,1.89,10.8,24,No,No,5.0
+HD100478,2025-01-07 13:30:00,2025-01-07 23:41:54,High,Data Request,Email,Applications,Resolved,0.45,10.2,8,Yes,No,3.0
+HD100415,2025-01-07 21:30:00,2025-01-09 02:41:12,Medium,Software Issue,Email,Infrastructure,Resolved,8.21,29.19,24,Yes,No,3.0
+HD100233,2025-01-08 09:30:00,2025-01-08 23:01:26,High,Hardware,Phone,Applications,Resolved,0.96,13.52,8,Yes,No,4.0
+HD100540,2025-01-08 09:45:00,2025-01-08 19:24:38,Medium,Software Issue,Web Portal,IT Support,Resolved,5.85,9.66,24,No,No,4.0
+HD100300,2025-01-08 16:45:00,2025-01-09 04:39:02,Medium,Account Access,Phone,IT Support,Resolved,2.82,11.9,24,No,No,4.0
+HD100369,2025-01-09 09:15:00,2025-01-10 03:22:14,Medium,Account Access,Email,Customer Operations,Resolved,2.08,18.12,24,No,No,4.0
+HD100170,2025-01-09 13:30:00,2025-01-11 17:04:23,Medium,Network,Web Portal,IT Support,Resolved,6.3,51.57,24,Yes,No,3.0
+HD100821,2025-01-09 14:00:00,2025-01-09 18:04:01,High,Network,Phone,Infrastructure,Resolved,0.75,4.07,8,No,No,5.0
+HD100272,2025-01-09 14:15:00,2025-01-09 21:10:19,Medium,Hardware,Web Portal,Customer Operations,Resolved,1.98,6.92,24,No,No,4.0
+HD100454,2025-01-10 10:15:00,2025-01-14 20:41:59,Low,Account Access,Phone,IT Support,Resolved,4.96,106.45,48,Yes,No,4.0
+HD100429,2025-01-10 15:45:00,2025-01-11 04:22:07,Medium,Data Request,Email,Customer Operations,Resolved,6.64,12.62,24,No,No,4.0
+HD100830,2025-01-11 10:00:00,2025-01-12 09:56:37,Medium,Network,Live Chat,Infrastructure,Resolved,1.93,23.94,24,No,No,5.0
+HD100385,2025-01-12 10:45:00,2025-01-12 13:37:18,Critical,Software Issue,Live Chat,IT Support,Resolved,0.17,2.87,4,No,No,4.0
+HD100787,2025-01-12 12:00:00,2025-01-12 21:36:36,Medium,Data Request,Email,Customer Operations,Resolved,2.31,9.61,24,No,No,5.0
+HD100138,2025-01-12 16:15:00,2025-01-13 04:27:42,Low,Account Access,Live Chat,IT Support,Resolved,6.48,12.21,48,No,Yes,5.0
+HD100147,2025-01-13 08:30:00,2025-01-13 17:20:49,High,Network,Email,Customer Operations,Resolved,0.67,8.85,8,Yes,No,5.0
+HD100663,2025-01-13 17:45:00,2025-01-14 14:22:41,Medium,Data Request,Web Portal,Applications,Resolved,1.87,20.63,24,No,No,4.0
+HD100970,2025-01-14 10:30:00,2025-01-14 21:55:48,High,Account Access,Web Portal,Infrastructure,Resolved,2.57,11.43,8,Yes,No,3.0
+HD100328,2025-01-14 11:00:00,2025-01-14 19:36:38,High,Billing,Phone,Customer Operations,Resolved,0.58,8.61,8,Yes,No,4.0
+HD100844,2025-01-14 14:15:00,2025-01-15 00:14:36,High,Network,Web Portal,Applications,Resolved,0.64,9.99,8,Yes,No,4.0
+HD100117,2025-01-14 16:30:00,2025-01-14 23:28:37,High,Account Access,Web Portal,Infrastructure,Resolved,2.36,6.98,8,No,No,4.0
+HD100870,2025-01-15 12:30:00,2025-01-15 17:11:01,Critical,Hardware,Web Portal,IT Support,Resolved,0.33,4.68,4,Yes,No,4.0
+HD100902,2025-01-16 09:45:00,2025-01-19 11:25:42,Low,Billing,Email,IT Support,Resolved,6.51,73.68,48,Yes,No,3.0
+HD100056,2025-01-16 11:15:00,2025-01-17 06:56:09,Medium,Hardware,Live Chat,IT Support,Resolved,1.99,19.69,24,No,No,5.0
+HD100817,2025-01-16 14:15:00,,High,Software Issue,Email,IT Support,Open,0.64,,8,Yes,No,
+HD100562,2025-01-16 15:00:00,2025-01-17 11:33:53,Medium,Hardware,Email,Applications,Resolved,2.79,20.56,24,No,No,5.0
+HD100250,2025-01-16 17:15:00,2025-01-17 08:54:36,Medium,Hardware,Phone,Customer Operations,Resolved,4.31,15.66,24,No,No,4.0
+HD100352,2025-01-17 10:45:00,2025-01-18 21:06:28,Low,Account Access,Email,Infrastructure,Resolved,3.98,34.36,48,No,No,4.0
+HD100397,2025-01-17 11:15:00,2025-01-17 16:05:46,High,Account Access,Email,IT Support,Resolved,1.72,4.85,8,No,No,5.0
+HD100811,2025-01-17 12:00:00,,Critical,Hardware,Web Portal,Applications,Open,0.62,,4,Yes,No,
+HD100574,2025-01-18 19:15:00,2025-01-20 05:32:26,Low,Hardware,Web Portal,Customer Operations,Resolved,1.5,34.29,48,No,No,5.0
+HD100699,2025-01-19 11:15:00,2025-01-20 05:09:47,Medium,Account Access,Web Portal,Customer Operations,Resolved,3.14,17.91,24,No,No,4.0
+HD100848,2025-01-19 12:15:00,2025-01-20 01:30:15,Critical,Network,Web Portal,IT Support,Resolved,0.21,13.25,4,Yes,No,4.0
+HD100584,2025-01-19 17:15:00,,High,Network,Live Chat,Infrastructure,Open,1.46,,8,Yes,No,
+HD100546,2025-01-20 12:30:00,,Medium,Hardware,Email,IT Support,Pending,1.81,,24,Yes,No,
+HD100887,2025-01-20 16:00:00,,Critical,Data Request,Email,IT Support,In Progress,0.17,,4,Yes,No,
+HD100898,2025-01-20 19:00:00,2025-01-21 22:19:37,High,Software Issue,Web Portal,Customer Operations,Resolved,0.28,27.33,8,Yes,No,3.0
+HD100858,2025-01-21 13:00:00,2025-01-22 06:27:56,Medium,Software Issue,Web Portal,Applications,Resolved,1.16,17.47,24,No,No,4.0
+HD100542,2025-01-21 15:30:00,2025-01-21 22:49:57,Medium,Hardware,Email,Applications,Resolved,1.51,7.33,24,No,No,5.0
+HD100150,2025-01-22 08:00:00,2025-01-22 23:48:31,High,Account Access,Web Portal,IT Support,Resolved,0.57,15.81,8,Yes,No,4.0
+HD100619,2025-01-23 11:15:00,2025-01-24 13:19:48,Low,Software Issue,Web Portal,Infrastructure,Resolved,8.48,26.08,48,No,No,4.0
+HD100036,2025-01-24 10:45:00,,Low,Network,Web Portal,IT Support,Pending,2.58,,48,Yes,No,
+HD100279,2025-01-24 17:45:00,2025-01-28 10:50:54,Low,Software Issue,Email,IT Support,Resolved,2.34,89.1,48,Yes,No,3.0
+HD100045,2025-01-25 10:00:00,2025-01-26 17:02:37,Low,Network,Web Portal,IT Support,Resolved,2.84,31.04,48,No,Yes,4.0
+HD100387,2025-01-25 12:45:00,2025-01-29 14:16:35,Low,Hardware,Email,IT Support,Resolved,8.23,97.53,48,Yes,No,4.0
+HD100518,2025-01-25 17:45:00,2025-01-26 03:22:58,High,Account Access,Email,IT Support,Resolved,0.69,9.63,8,Yes,No,3.0
+HD100899,2025-01-26 14:15:00,2025-01-27 22:13:15,Medium,Account Access,Live Chat,Applications,Resolved,2.69,31.97,24,Yes,Yes,4.0
+HD100659,2025-01-27 13:15:00,,High,Billing,Web Portal,IT Support,In Progress,0.19,,8,Yes,No,
+HD100069,2025-01-28 12:00:00,2025-01-29 02:06:11,High,Network,Live Chat,IT Support,Resolved,0.37,14.1,8,Yes,No,4.0
+HD100217,2025-01-29 14:00:00,2025-01-31 03:56:59,High,Software Issue,Phone,Applications,Resolved,0.48,37.95,8,Yes,No,4.0
+HD100127,2025-01-29 17:45:00,2025-01-30 13:59:48,Medium,Hardware,Web Portal,Applications,Resolved,1.74,20.25,24,No,No,5.0
+HD100439,2025-01-30 18:45:00,2025-02-01 20:42:36,Medium,Account Access,Email,Customer Operations,Resolved,2.74,49.96,24,Yes,No,3.0
+HD100431,2025-01-31 11:00:00,2025-02-01 19:05:12,Low,Hardware,Email,Applications,Resolved,4.5,32.09,48,No,No,5.0
+HD100678,2025-01-31 12:45:00,2025-02-01 13:08:40,Low,Hardware,Email,Applications,Resolved,4.49,24.39,48,No,No,4.0
+HD100246,2025-01-31 14:45:00,2025-02-02 15:46:54,High,Hardware,Email,Infrastructure,Resolved,0.97,49.03,8,Yes,No,3.0
+HD100280,2025-01-31 18:30:00,2025-02-01 17:10:38,Medium,Account Access,Phone,Infrastructure,Resolved,3.97,22.68,24,No,No,5.0
+HD100753,2025-02-01 09:45:00,2025-02-05 03:22:29,Low,Hardware,Web Portal,Infrastructure,Resolved,2.14,89.62,48,Yes,No,4.0
+HD100007,2025-02-01 11:30:00,2025-02-02 11:47:05,Medium,Hardware,Web Portal,Infrastructure,Resolved,1.13,24.28,24,Yes,No,3.0
+HD100881,2025-02-01 13:45:00,2025-02-01 19:46:48,High,Network,Email,IT Support,Resolved,0.26,6.03,8,No,No,4.0
+HD100196,2025-02-01 14:00:00,2025-02-02 05:08:29,Low,Software Issue,Web Portal,Customer Operations,Resolved,3.65,15.14,48,No,No,4.0
+HD100728,2025-02-02 13:30:00,2025-02-02 23:44:53,High,Software Issue,Email,IT Support,Resolved,2.37,10.25,8,Yes,No,3.0
+HD100172,2025-02-02 14:45:00,2025-02-03 03:38:01,High,Network,Phone,Infrastructure,Resolved,0.64,12.88,8,Yes,No,4.0
+HD100001,2025-02-02 16:45:00,2025-02-03 08:02:21,Low,Billing,Phone,IT Support,Resolved,11.7,15.29,48,No,No,5.0
+HD100695,2025-02-02 18:15:00,2025-02-04 15:22:39,Low,Network,Web Portal,Infrastructure,Resolved,4.43,45.13,48,No,No,3.0
+HD100133,2025-02-03 08:45:00,2025-02-04 00:45:33,Low,Account Access,Web Portal,IT Support,Resolved,7.33,16.01,48,No,No,5.0
+HD100359,2025-02-03 12:00:00,,Low,Network,Web Portal,Applications,Open,7.15,,48,Yes,No,
+HD100033,2025-02-03 12:30:00,2025-02-04 06:48:10,Medium,Software Issue,Web Portal,IT Support,Resolved,2.38,18.3,24,No,No,5.0
+HD100910,2025-02-03 16:45:00,2025-02-06 13:55:14,Medium,Billing,Email,IT Support,Resolved,1.86,69.17,24,Yes,No,4.0
+HD100826,2025-02-03 18:45:00,2025-02-04 03:38:02,Medium,Hardware,Web Portal,IT Support,Resolved,3.3,8.88,24,No,Yes,4.0
+HD100010,2025-02-04 09:45:00,2025-02-08 02:06:43,Medium,Network,Web Portal,Applications,Resolved,4.73,88.36,24,Yes,No,4.0
+HD100581,2025-02-04 11:45:00,2025-02-04 22:56:19,Critical,Network,Phone,Infrastructure,Resolved,0.47,11.19,4,Yes,Yes,4.0
+HD100791,2025-02-04 13:00:00,2025-02-05 06:24:41,Low,Software Issue,Web Portal,Infrastructure,Resolved,4.95,17.41,48,No,No,4.0
+HD100977,2025-02-04 13:30:00,2025-02-06 09:43:49,Medium,Account Access,Web Portal,Infrastructure,Resolved,2.91,44.23,24,Yes,No,3.0
+HD100674,2025-02-04 16:00:00,2025-02-06 13:02:36,Medium,Software Issue,Email,Applications,Resolved,3.21,45.04,24,Yes,No,4.0
+HD100700,2025-02-04 16:45:00,2025-02-05 02:25:45,Low,Software Issue,Phone,IT Support,Resolved,3.58,9.68,48,No,No,5.0
+HD100951,2025-02-04 17:15:00,2025-02-05 03:34:48,High,Software Issue,Email,Applications,Resolved,0.47,10.33,8,Yes,No,2.0
+HD100376,2025-02-04 18:30:00,,High,Software Issue,Email,Infrastructure,Pending,0.82,,8,Yes,No,
+HD100243,2025-02-04 18:45:00,,Medium,Data Request,Web Portal,IT Support,In Progress,2.26,,24,Yes,No,
+HD100218,2025-02-05 09:15:00,2025-02-05 20:56:43,Low,Account Access,Email,IT Support,Resolved,6.02,11.7,48,No,No,5.0
+HD100087,2025-02-05 10:00:00,2025-02-06 21:35:36,Medium,Software Issue,Web Portal,Infrastructure,Resolved,5.35,35.59,24,Yes,No,3.0
+HD100588,2025-02-06 16:30:00,2025-02-07 18:23:04,High,Hardware,Live Chat,IT Support,Resolved,0.8,25.88,8,Yes,No,3.0
+HD100891,2025-02-06 19:30:00,,High,Account Access,Email,Customer Operations,Open,0.26,,8,Yes,No,
+HD100580,2025-02-07 12:00:00,2025-02-08 21:27:14,Low,Account Access,Email,Infrastructure,Resolved,3.96,33.45,48,No,No,4.0
+HD100258,2025-02-07 19:00:00,2025-02-08 17:35:05,Low,Software Issue,Web Portal,Applications,Resolved,2.3,22.58,48,No,No,4.0
+HD100818,2025-02-08 08:45:00,2025-02-10 17:43:44,Medium,Software Issue,Web Portal,IT Support,Resolved,1.66,56.98,24,Yes,No,4.0
+HD100171,2025-02-08 10:30:00,2025-02-10 08:23:38,Medium,Data Request,Live Chat,Infrastructure,Resolved,2.61,45.89,24,Yes,Yes,3.0
+HD100516,2025-02-08 10:45:00,2025-02-10 09:34:30,Low,Network,Email,Customer Operations,Resolved,1.79,46.83,48,No,No,3.0
+HD100460,2025-02-08 14:15:00,2025-02-09 05:31:28,Medium,Billing,Phone,IT Support,Resolved,1.34,15.27,24,No,No,5.0
+HD100583,2025-02-08 19:00:00,2025-02-09 05:13:06,High,Software Issue,Live Chat,IT Support,Resolved,0.75,10.22,8,Yes,No,3.0
+HD100480,2025-02-09 10:45:00,2025-02-10 04:05:03,Low,Hardware,Live Chat,Customer Operations,Resolved,7.22,17.33,48,No,No,3.0
+HD100322,2025-02-09 15:00:00,2025-02-09 18:54:09,Critical,Software Issue,Web Portal,Infrastructure,Resolved,0.4,3.9,4,No,No,4.0
+HD100310,2025-02-09 21:45:00,2025-02-10 06:46:49,Low,Account Access,Web Portal,IT Support,Resolved,4.78,9.03,48,No,No,5.0
+HD100808,2025-02-10 15:00:00,2025-02-11 00:57:25,Medium,Network,Web Portal,Customer Operations,Resolved,7.97,9.96,24,No,No,5.0
+HD100120,2025-02-11 08:45:00,2025-02-12 11:14:04,High,Software Issue,Web Portal,Applications,Resolved,0.59,26.48,8,Yes,Yes,4.0
+HD100501,2025-02-11 09:00:00,2025-02-11 13:13:34,Critical,Software Issue,Email,IT Support,Resolved,0.27,4.23,4,Yes,No,3.0
+HD100873,2025-02-11 13:45:00,2025-02-11 21:06:52,Critical,Account Access,Phone,IT Support,Resolved,0.8,7.36,4,Yes,No,4.0
+HD100365,2025-02-12 09:00:00,2025-02-13 02:39:07,Medium,Software Issue,Phone,Customer Operations,Resolved,1.25,17.65,24,No,No,4.0
+HD100538,2025-02-12 13:00:00,2025-02-13 17:46:24,Medium,Hardware,Live Chat,Infrastructure,Resolved,2.52,28.77,24,Yes,No,3.0
+HD100726,2025-02-12 18:45:00,2025-02-13 16:24:58,Medium,Billing,Email,Customer Operations,Resolved,1.46,21.67,24,No,No,3.0
+HD100778,2025-02-13 09:45:00,2025-02-14 14:09:00,Medium,Account Access,Email,Applications,Resolved,2.85,28.4,24,Yes,No,4.0
+HD100946,2025-02-13 14:30:00,2025-02-14 01:29:25,Medium,Data Request,Phone,IT Support,Resolved,3.1,10.99,24,No,Yes,4.0
+HD100497,2025-02-13 15:00:00,2025-02-15 04:55:59,Medium,Network,Web Portal,Customer Operations,Resolved,1.19,37.93,24,Yes,No,4.0
+HD100863,2025-02-13 15:00:00,2025-02-14 15:16:13,Medium,Network,Email,Infrastructure,Resolved,2.1,24.27,24,Yes,No,3.0
+HD100724,2025-02-13 15:45:00,2025-02-14 05:56:28,Medium,Software Issue,Web Portal,Customer Operations,Resolved,1.94,14.19,24,No,No,5.0
+HD100198,2025-02-13 15:45:00,2025-02-15 04:34:26,Medium,Account Access,Live Chat,Applications,Resolved,2.54,36.82,24,Yes,No,4.0
+HD100313,2025-02-13 21:45:00,2025-02-16 04:29:22,Medium,Hardware,Email,Applications,Resolved,5.84,54.74,24,Yes,No,4.0
+HD100418,2025-02-14 10:45:00,,Medium,Billing,Email,Customer Operations,Open,3.55,,24,Yes,No,
+HD100386,2025-02-14 12:00:00,2025-02-15 01:02:44,Medium,Network,Live Chat,Infrastructure,Resolved,3.16,13.05,24,No,No,4.0
+HD100783,2025-02-14 13:00:00,2025-02-15 01:14:28,Medium,Data Request,Live Chat,Applications,Resolved,3.21,12.24,24,No,No,5.0
+HD100784,2025-02-14 15:45:00,2025-02-15 09:58:52,Medium,Software Issue,Web Portal,Customer Operations,Resolved,4.91,18.23,24,No,Yes,4.0
+HD100436,2025-02-15 10:30:00,2025-02-16 18:45:52,Low,Hardware,Web Portal,IT Support,Resolved,4.37,32.26,48,No,No,4.0
+HD100874,2025-02-15 17:15:00,2025-02-16 08:46:08,High,Account Access,Web Portal,IT Support,Resolved,0.47,15.52,8,Yes,No,2.0
+HD100759,2025-02-16 14:00:00,2025-02-17 06:25:52,Medium,Data Request,Email,IT Support,Resolved,3.77,16.43,24,No,No,3.0
+HD100221,2025-02-16 14:30:00,2025-02-17 13:16:37,Medium,Software Issue,Email,IT Support,Resolved,2.32,22.78,24,No,No,3.0
+HD100018,2025-02-16 16:00:00,2025-02-17 02:36:54,Critical,Account Access,Web Portal,Applications,Resolved,0.37,10.62,4,Yes,No,3.0
+HD100157,2025-02-16 18:45:00,2025-02-17 14:43:30,High,Account Access,Live Chat,IT Support,Resolved,0.51,19.98,8,Yes,No,4.0
+HD100705,2025-02-17 08:45:00,2025-02-18 23:15:35,Medium,Account Access,Email,Applications,Resolved,1.75,38.51,24,Yes,No,4.0
+HD100945,2025-02-17 10:00:00,2025-02-18 06:20:04,High,Account Access,Web Portal,IT Support,Resolved,0.4,20.33,8,Yes,No,4.0
+HD100434,2025-02-17 16:15:00,2025-02-17 21:34:55,Medium,Software Issue,Web Portal,Applications,Resolved,2.9,5.33,24,No,No,5.0
+HD100074,2025-02-17 16:45:00,2025-02-18 06:51:08,Low,Network,Email,Applications,Resolved,3.93,14.1,48,No,No,4.0
+HD100670,2025-02-18 09:00:00,2025-02-18 23:45:19,Medium,Hardware,Email,Customer Operations,Resolved,1.75,14.76,24,No,No,4.0
+HD100443,2025-02-18 10:15:00,2025-02-19 05:17:26,High,Account Access,Live Chat,Infrastructure,Resolved,0.78,19.04,8,Yes,No,4.0
+HD100948,2025-02-18 14:15:00,,Low,Account Access,Phone,Infrastructure,Pending,6.15,,48,Yes,No,
+HD100414,2025-02-18 21:00:00,2025-02-19 13:39:31,Medium,Account Access,Email,IT Support,Resolved,1.81,16.66,24,No,No,5.0
+HD100823,2025-02-19 08:30:00,2025-02-19 12:42:00,Critical,Hardware,Phone,Infrastructure,Resolved,0.23,4.2,4,Yes,Yes,2.0
+HD100604,2025-02-19 17:30:00,2025-02-20 01:33:42,Medium,Software Issue,Web Portal,Customer Operations,Resolved,3.19,8.06,24,No,No,5.0
+HD100721,2025-02-20 08:30:00,2025-02-21 04:29:59,Medium,Network,Web Portal,Infrastructure,Resolved,3.61,20.0,24,No,Yes,4.0
+HD100682,2025-02-20 09:00:00,2025-02-22 20:31:14,Low,Account Access,Email,Applications,Resolved,3.62,59.52,48,Yes,No,4.0
+HD100241,2025-02-21 08:00:00,2025-02-21 20:30:30,Medium,Data Request,Phone,IT Support,Resolved,3.42,12.51,24,No,No,4.0
+HD100306,2025-02-21 10:15:00,2025-02-21 13:25:47,Medium,Account Access,Email,Infrastructure,Resolved,2.54,3.18,24,No,No,4.0
+HD100118,2025-02-21 12:30:00,2025-02-21 14:30:35,Critical,Network,Live Chat,Infrastructure,Resolved,0.15,2.01,4,No,No,4.0
+HD100462,2025-02-21 13:45:00,2025-02-22 02:43:48,Medium,Billing,Web Portal,IT Support,Resolved,3.95,12.98,24,No,No,5.0
+HD100769,2025-02-21 14:45:00,2025-02-23 04:08:40,Low,Network,Email,Applications,Resolved,8.8,37.39,48,No,No,5.0
+HD100100,2025-02-21 15:15:00,2025-02-21 19:16:05,High,Account Access,Live Chat,Customer Operations,Resolved,2.06,4.02,8,No,Yes,4.0
+HD100620,2025-02-21 18:00:00,2025-02-22 13:30:46,Low,Data Request,Web Portal,IT Support,Resolved,4.67,19.51,48,No,No,3.0
+HD100329,2025-02-21 18:15:00,2025-02-22 10:21:00,Medium,Hardware,Live Chat,Applications,Resolved,1.87,16.1,24,No,No,4.0
+HD100408,2025-02-22 09:30:00,2025-02-23 01:16:42,Medium,Software Issue,Web Portal,IT Support,Resolved,3.24,15.78,24,No,No,4.0
+HD100256,2025-02-22 10:00:00,2025-02-22 18:38:44,Medium,Billing,Email,Customer Operations,Resolved,1.33,8.65,24,No,No,4.0
+HD100528,2025-02-22 12:00:00,,Low,Account Access,Phone,IT Support,Open,4.76,,48,Yes,No,
+HD100924,2025-02-22 12:15:00,2025-02-22 21:01:32,Medium,Data Request,Live Chat,IT Support,Resolved,7.02,8.78,24,No,No,3.0
+HD100834,2025-02-22 20:30:00,,Low,Hardware,Phone,Infrastructure,Pending,8.43,,48,Yes,No,
+HD100752,2025-02-23 09:45:00,2025-02-24 04:30:47,Medium,Hardware,Web Portal,Applications,Resolved,1.87,18.76,24,No,No,5.0
+HD100975,2025-02-23 14:00:00,2025-02-24 12:33:42,Medium,Account Access,Web Portal,Customer Operations,Resolved,1.21,22.56,24,No,No,3.0
+HD100522,2025-02-23 16:15:00,2025-02-24 00:39:28,Medium,Billing,Web Portal,IT Support,Resolved,1.97,8.41,24,No,No,5.0
+HD100938,2025-02-24 14:15:00,2025-02-25 17:06:37,High,Network,Phone,Applications,Resolved,0.5,26.86,8,Yes,No,4.0
+HD100457,2025-02-24 17:45:00,2025-02-25 03:38:54,Medium,Data Request,Email,IT Support,Resolved,1.49,9.9,24,No,No,5.0
+HD100182,2025-02-25 10:00:00,2025-02-25 22:31:02,Low,Software Issue,Email,Applications,Resolved,10.01,12.52,48,No,No,5.0
+HD100273,2025-02-25 15:30:00,2025-02-26 20:32:38,Medium,Network,Phone,Customer Operations,Resolved,2.06,29.04,24,Yes,No,3.0
+HD100357,2025-02-25 16:00:00,2025-02-27 00:23:43,Medium,Hardware,Live Chat,Infrastructure,Resolved,2.39,32.4,24,Yes,Yes,3.0
+HD100390,2025-02-25 16:30:00,,High,Software Issue,Web Portal,Customer Operations,In Progress,0.62,,8,Yes,No,
+HD100533,2025-02-26 14:00:00,2025-03-01 04:28:11,Medium,Hardware,Web Portal,Applications,Resolved,1.19,62.47,24,Yes,No,4.0
+HD100058,2025-02-26 14:00:00,2025-02-27 04:52:02,Medium,Account Access,Live Chat,Applications,Resolved,1.22,14.87,24,No,No,4.0
+HD100536,2025-02-26 15:00:00,,Medium,Billing,Email,Infrastructure,Pending,4.12,,24,Yes,No,
+HD100961,2025-02-26 17:45:00,2025-03-03 17:45:00,Low,Software Issue,Email,IT Support,Resolved,5.44,120.0,48,Yes,No,3.0
+HD100884,2025-02-26 21:15:00,2025-02-27 19:33:17,Medium,Hardware,Web Portal,Customer Operations,Resolved,2.21,22.3,24,No,No,4.0
+HD100937,2025-02-27 10:30:00,2025-02-27 17:00:22,Medium,Software Issue,Web Portal,IT Support,Resolved,5.21,6.51,24,No,No,4.0
+HD100847,2025-02-27 13:45:00,2025-02-28 06:35:06,High,Network,Email,Customer Operations,Resolved,0.59,16.84,8,Yes,No,5.0
+HD100750,2025-02-27 19:45:00,2025-02-27 22:13:30,Critical,Software Issue,Email,Customer Operations,Resolved,0.28,2.48,4,No,Yes,4.0
+HD100083,2025-02-28 09:15:00,2025-03-02 01:09:00,Medium,Network,Phone,Applications,Resolved,2.69,39.9,24,Yes,No,2.0
+HD100178,2025-02-28 14:15:00,2025-03-02 15:20:00,Low,Software Issue,Live Chat,IT Support,Resolved,2.46,49.08,48,Yes,No,3.0
+HD100287,2025-02-28 17:00:00,2025-03-01 00:51:37,Low,Network,Live Chat,Infrastructure,Resolved,6.29,7.86,48,No,No,4.0
+HD100187,2025-03-02 13:45:00,2025-03-04 17:13:31,Low,Network,Email,IT Support,Resolved,5.81,51.48,48,Yes,No,3.0
+HD100532,2025-03-02 16:00:00,2025-03-03 09:52:59,Medium,Account Access,Email,Customer Operations,Resolved,3.08,17.88,24,No,No,4.0
+HD100623,2025-03-02 17:15:00,2025-03-03 08:37:43,High,Hardware,Web Portal,Infrastructure,Resolved,0.64,15.38,8,Yes,No,3.0
+HD100467,2025-03-02 20:30:00,2025-03-05 06:32:30,Low,Network,Email,Infrastructure,Resolved,2.83,58.04,48,Yes,No,3.0
+HD100350,2025-03-02 20:45:00,2025-03-03 07:45:02,Critical,Software Issue,Phone,IT Support,Resolved,0.19,11.0,4,Yes,No,3.0
+HD100041,2025-03-02 21:15:00,,High,Software Issue,Web Portal,IT Support,Open,0.53,,8,Yes,No,
+HD100168,2025-03-02 21:15:00,2025-03-03 01:33:04,Medium,Account Access,Web Portal,Infrastructure,Resolved,3.3,4.3,24,No,No,4.0
+HD100685,2025-03-03 10:45:00,,High,Account Access,Live Chat,Applications,Pending,0.94,,8,Yes,No,
+HD100703,2025-03-03 17:00:00,2025-03-05 09:52:08,Medium,Hardware,Web Portal,IT Support,Resolved,1.91,40.87,24,Yes,Yes,4.0
+HD100262,2025-03-04 10:15:00,2025-03-05 11:30:48,Low,Network,Live Chat,Applications,Resolved,6.07,25.26,48,No,No,4.0
+HD100704,2025-03-04 16:45:00,2025-03-06 12:48:09,Low,Network,Web Portal,Infrastructure,Resolved,2.24,44.05,48,No,No,5.0
+HD100259,2025-03-05 08:30:00,2025-03-06 02:49:41,Critical,Hardware,Live Chat,Applications,Resolved,0.49,18.33,4,Yes,No,4.0
+HD100908,2025-03-05 09:45:00,2025-03-05 11:45:53,Critical,Data Request,Email,Infrastructure,Resolved,0.34,2.01,4,No,Yes,5.0
+HD100544,2025-03-05 15:45:00,2025-03-06 08:58:43,High,Software Issue,Web Portal,Infrastructure,Resolved,0.69,17.23,8,Yes,No,4.0
+HD100411,2025-03-05 16:00:00,2025-03-06 17:30:57,Medium,Network,Web Portal,IT Support,Resolved,1.12,25.52,24,Yes,No,4.0
+HD100761,2025-03-06 08:00:00,2025-03-08 05:16:14,Medium,Data Request,Web Portal,IT Support,Resolved,2.28,45.27,24,Yes,No,4.0
+HD100661,2025-03-06 08:30:00,2025-03-08 20:42:56,Low,Software Issue,Phone,Applications,Resolved,6.34,60.22,48,Yes,No,4.0
+HD100230,2025-03-06 14:45:00,2025-03-06 22:32:08,Medium,Hardware,Email,IT Support,Resolved,0.99,7.79,24,No,No,4.0
+HD100349,2025-03-07 10:00:00,2025-03-07 16:39:33,High,Billing,Web Portal,Infrastructure,Resolved,0.68,6.66,8,No,No,5.0
+HD100251,2025-03-07 11:15:00,2025-03-08 07:02:24,Medium,Data Request,Web Portal,Applications,Resolved,4.75,19.79,24,No,No,4.0
+HD100392,2025-03-07 20:30:00,2025-03-08 08:54:55,Medium,Network,Phone,Applications,Resolved,2.36,12.42,24,No,Yes,4.0
+HD100023,2025-03-08 10:15:00,2025-03-08 18:33:54,Critical,Hardware,Email,Customer Operations,Resolved,0.31,8.32,4,Yes,No,4.0
+HD100469,2025-03-08 14:30:00,2025-03-10 12:22:33,Medium,Software Issue,Live Chat,Applications,Resolved,2.59,45.88,24,Yes,No,3.0
+HD100564,2025-03-08 15:45:00,2025-03-10 15:02:23,Medium,Account Access,Phone,IT Support,Resolved,1.13,47.29,24,Yes,No,3.0
+HD100912,2025-03-08 20:45:00,2025-03-09 05:10:23,High,Hardware,Web Portal,IT Support,Resolved,1.43,8.42,8,Yes,No,4.0
+HD100635,2025-03-08 20:45:00,2025-03-09 14:16:46,Medium,Hardware,Web Portal,IT Support,Resolved,2.15,17.53,24,No,No,5.0
+HD100253,2025-03-10 11:00:00,2025-03-11 10:56:28,Medium,Software Issue,Email,IT Support,Resolved,1.1,23.94,24,No,No,5.0
+HD100072,2025-03-11 17:15:00,2025-03-12 11:00:59,Medium,Data Request,Web Portal,Applications,Resolved,2.78,17.77,24,No,No,4.0
+HD100888,2025-03-12 11:00:00,2025-03-13 10:35:56,Low,Billing,Phone,IT Support,Resolved,2.63,23.6,48,No,No,3.0
+HD100523,2025-03-12 21:45:00,2025-03-13 22:51:21,Medium,Account Access,Phone,Applications,Resolved,4.55,25.11,24,Yes,No,4.0
+HD100052,2025-03-13 10:00:00,2025-03-13 14:31:30,Critical,Account Access,Phone,Applications,Resolved,1.13,4.53,4,Yes,No,3.0
+HD100398,2025-03-13 10:45:00,2025-03-13 16:01:35,High,Account Access,Phone,IT Support,Resolved,0.45,5.28,8,No,No,5.0
+HD100543,2025-03-13 15:00:00,2025-03-14 06:59:59,Medium,Data Request,Live Chat,Infrastructure,Resolved,11.69,16.0,24,No,No,4.0
+HD100993,2025-03-13 15:00:00,2025-03-14 04:42:12,Medium,Account Access,Phone,Customer Operations,Resolved,2.02,13.7,24,No,No,5.0
+HD100426,2025-03-14 11:45:00,2025-03-14 21:25:12,Medium,Hardware,Web Portal,Infrastructure,Resolved,5.83,9.67,24,No,No,4.0
+HD100838,2025-03-14 15:30:00,2025-03-15 10:02:20,High,Account Access,Email,Applications,Resolved,1.15,18.54,8,Yes,No,3.0
+HD100102,2025-03-14 16:00:00,2025-03-15 01:34:18,High,Account Access,Web Portal,IT Support,Resolved,1.03,9.57,8,Yes,No,4.0
+HD100653,2025-03-15 09:15:00,,Low,Software Issue,Email,Infrastructure,Open,6.86,,48,Yes,No,
+HD100664,2025-03-15 10:45:00,,High,Network,Email,IT Support,In Progress,1.82,,8,Yes,No,
+HD100339,2025-03-15 13:45:00,,Medium,Software Issue,Web Portal,Customer Operations,In Progress,3.98,,24,Yes,No,
+HD100009,2025-03-15 14:30:00,2025-03-16 01:43:15,High,Account Access,Email,Infrastructure,Resolved,0.76,11.22,8,Yes,No,5.0
+HD100872,2025-03-15 19:00:00,2025-03-16 02:23:19,Medium,Software Issue,Email,IT Support,Resolved,1.47,7.39,24,No,No,4.0
+HD100224,2025-03-15 20:45:00,2025-03-16 00:50:52,High,Network,Email,IT Support,Resolved,0.76,4.1,8,No,Yes,4.0
+HD100735,2025-03-18 10:15:00,2025-03-18 18:49:52,High,Account Access,Live Chat,IT Support,Resolved,0.79,8.58,8,Yes,No,3.0
+HD100142,2025-03-20 17:15:00,2025-03-21 19:57:08,Medium,Account Access,Web Portal,Applications,Resolved,2.23,26.7,24,Yes,No,3.0
+HD100964,2025-03-21 12:15:00,2025-03-23 02:48:40,Medium,Software Issue,Email,IT Support,Resolved,2.49,38.56,24,Yes,No,4.0
+HD100903,2025-03-21 20:30:00,,High,Network,Email,IT Support,In Progress,1.74,,8,Yes,No,
+HD100363,2025-03-23 17:00:00,2025-03-24 11:16:53,Medium,Hardware,Web Portal,IT Support,Resolved,1.62,18.28,24,No,No,5.0
+HD100976,2025-03-24 14:30:00,2025-03-25 11:53:56,Low,Software Issue,Web Portal,IT Support,Resolved,9.98,21.4,48,No,No,4.0
+HD100078,2025-03-24 15:45:00,2025-03-25 06:37:34,High,Network,Web Portal,IT Support,Resolved,0.76,14.88,8,Yes,No,3.0
+HD100032,2025-03-24 16:15:00,2025-03-26 07:11:00,Medium,Account Access,Web Portal,Customer Operations,Resolved,4.2,38.93,24,Yes,No,4.0
+HD100567,2025-03-25 12:15:00,2025-03-25 23:27:36,Critical,Billing,Phone,Infrastructure,Resolved,0.32,11.21,4,Yes,No,4.0
+HD100412,2025-03-25 18:45:00,2025-03-30 18:45:00,Low,Account Access,Email,Infrastructure,Resolved,6.44,120.0,48,Yes,No,4.0
+HD100326,2025-03-26 08:45:00,2025-03-27 16:03:52,Low,Billing,Web Portal,IT Support,Resolved,7.39,31.31,48,No,No,4.0
+HD100626,2025-03-26 14:30:00,2025-03-27 08:10:18,Medium,Hardware,Web Portal,Infrastructure,Resolved,4.24,17.67,24,No,No,5.0
+HD100486,2025-03-26 19:00:00,,Medium,Network,Email,Customer Operations,Pending,2.06,,24,Yes,No,
+HD100637,2025-03-27 13:30:00,,Medium,Billing,Web Portal,IT Support,Open,1.88,,24,Yes,No,
+HD100148,2025-03-27 14:45:00,2025-03-29 05:56:10,Low,Network,Phone,Applications,Resolved,4.54,39.19,48,No,No,3.0
+HD100510,2025-03-28 13:15:00,2025-03-31 12:40:20,Medium,Software Issue,Email,Infrastructure,Resolved,3.49,71.42,24,Yes,Yes,3.0
+HD100327,2025-03-28 15:00:00,,High,Software Issue,Email,Infrastructure,In Progress,0.49,,8,Yes,No,
+HD100719,2025-03-28 15:30:00,2025-03-28 16:54:30,Critical,Data Request,Web Portal,IT Support,Resolved,0.64,1.41,4,No,No,4.0
+HD100566,2025-03-28 20:15:00,2025-03-29 04:51:52,Medium,Billing,Phone,IT Support,Resolved,2.08,8.61,24,No,No,4.0
+HD100854,2025-03-29 11:15:00,2025-03-29 19:47:39,Medium,Software Issue,Email,IT Support,Resolved,1.32,8.54,24,No,No,5.0
+HD100593,2025-03-29 11:45:00,2025-03-30 05:29:52,Medium,Billing,Phone,Applications,Resolved,2.09,17.75,24,No,No,5.0
+HD100384,2025-03-29 13:45:00,2025-03-30 01:03:25,Critical,Hardware,Web Portal,IT Support,Resolved,0.45,11.31,4,Yes,No,3.0
+HD100832,2025-03-29 14:00:00,2025-03-30 16:59:52,Medium,Network,Email,IT Support,Resolved,3.76,27.0,24,Yes,No,4.0
+HD100097,2025-03-29 16:00:00,2025-03-29 17:57:01,Critical,Account Access,Web Portal,Infrastructure,Resolved,0.24,1.95,4,No,No,3.0
+HD100189,2025-03-29 16:00:00,2025-03-29 22:12:42,High,Account Access,Email,Customer Operations,Resolved,1.06,6.21,8,No,No,5.0
+HD100119,2025-03-31 09:00:00,,High,Software Issue,Email,IT Support,Pending,1.94,,8,Yes,No,
+HD100315,2025-03-31 09:15:00,2025-03-31 20:10:39,Medium,Software Issue,Email,Applications,Resolved,3.19,10.93,24,No,No,5.0
+HD100857,2025-03-31 14:15:00,2025-03-31 19:26:41,Medium,Billing,Web Portal,Applications,Resolved,2.36,5.19,24,No,No,4.0
+HD100831,2025-03-31 17:45:00,,High,Hardware,Web Portal,Infrastructure,In Progress,0.43,,8,Yes,No,
+HD100989,2025-03-31 18:15:00,2025-04-01 16:29:52,High,Data Request,Live Chat,Customer Operations,Resolved,1.13,22.25,8,Yes,No,4.0
+HD100508,2025-04-01 11:45:00,2025-04-05 01:13:48,Low,Billing,Email,Applications,Resolved,7.14,85.48,48,Yes,No,3.0
+HD100925,2025-04-01 12:30:00,2025-04-01 14:05:25,Critical,Software Issue,Web Portal,Applications,Resolved,0.31,1.59,4,No,No,4.0
+HD100617,2025-04-02 10:00:00,2025-04-02 17:01:12,High,Software Issue,Email,Applications,Resolved,0.22,7.02,8,No,No,4.0
+HD100568,2025-04-02 16:00:00,2025-04-03 00:25:56,High,Hardware,Email,IT Support,Resolved,1.42,8.43,8,Yes,No,4.0
+HD100483,2025-04-02 16:45:00,2025-04-02 22:01:13,High,Billing,Phone,Applications,Resolved,1.09,5.27,8,No,No,4.0
+HD100696,2025-04-03 10:30:00,2025-04-03 19:04:34,High,Software Issue,Phone,IT Support,Resolved,1.86,8.58,8,Yes,Yes,3.0
+HD100919,2025-04-03 18:00:00,2025-04-04 04:35:31,Critical,Network,Live Chat,Customer Operations,Resolved,0.41,10.59,4,Yes,No,4.0
+HD100933,2025-04-04 08:30:00,,Medium,Hardware,Phone,IT Support,Open,4.76,,24,Yes,No,
+HD100346,2025-04-04 18:45:00,2025-04-04 21:46:21,Critical,Network,Live Chat,IT Support,Resolved,0.53,3.02,4,No,No,4.0
+HD100380,2025-04-06 15:15:00,2025-04-07 08:51:59,Medium,Data Request,Email,Customer Operations,Resolved,1.49,17.62,24,No,No,5.0
+HD100211,2025-04-06 21:45:00,2025-04-09 00:03:43,Low,Software Issue,Phone,Applications,Resolved,4.09,50.31,48,Yes,No,4.0
+HD100209,2025-04-07 13:15:00,2025-04-07 18:11:36,High,Account Access,Web Portal,IT Support,Resolved,0.9,4.94,8,No,No,5.0
+HD100292,2025-04-08 13:15:00,2025-04-09 05:00:39,Medium,Network,Email,Applications,Resolved,2.69,15.76,24,No,No,4.0
+HD100206,2025-04-08 14:30:00,,Medium,Software Issue,Phone,IT Support,Open,0.76,,24,Yes,No,
+HD100618,2025-04-08 17:15:00,2025-04-09 18:47:24,Low,Account Access,Web Portal,Customer Operations,Resolved,3.65,25.54,48,No,No,5.0
+HD100890,2025-04-09 08:45:00,2025-04-09 17:51:23,High,Software Issue,Live Chat,IT Support,Resolved,0.89,9.11,8,Yes,No,4.0
+HD100744,2025-04-09 09:15:00,2025-04-09 16:45:45,Medium,Hardware,Email,Customer Operations,Resolved,3.77,7.51,24,No,No,4.0
+HD100509,2025-04-09 16:00:00,2025-04-10 19:00:47,Medium,Network,Phone,Infrastructure,Resolved,3.65,27.01,24,Yes,No,3.0
+HD100779,2025-04-09 18:45:00,2025-04-10 09:04:22,High,Network,Email,Infrastructure,Resolved,0.66,14.32,8,Yes,No,4.0
+HD100216,2025-04-10 10:15:00,2025-04-10 15:50:30,High,Network,Email,Applications,Resolved,0.67,5.59,8,No,No,5.0
+HD100143,2025-04-11 08:15:00,2025-04-11 10:50:04,Medium,Data Request,Email,IT Support,Resolved,1.64,2.58,24,No,No,4.0
+HD100281,2025-04-11 11:00:00,2025-04-14 03:26:10,Medium,Network,Email,Customer Operations,Resolved,1.52,64.44,24,Yes,No,4.0
+HD100505,2025-04-11 15:00:00,2025-04-12 21:25:02,High,Network,Email,Customer Operations,Resolved,0.63,30.42,8,Yes,No,3.0
+HD100950,2025-04-12 10:00:00,2025-04-13 08:13:04,Low,Software Issue,Phone,Infrastructure,Resolved,2.99,22.22,48,No,No,4.0
+HD100039,2025-04-12 10:15:00,,Medium,Account Access,Web Portal,Customer Operations,Open,1.39,,24,Yes,No,
+HD100111,2025-04-12 14:30:00,2025-04-13 06:18:25,Medium,Software Issue,Email,IT Support,Resolved,1.31,15.81,24,No,No,3.0
+HD100413,2025-04-12 18:00:00,2025-04-13 10:37:13,Medium,Hardware,Phone,IT Support,Resolved,1.43,16.62,24,No,No,4.0
+HD100399,2025-04-13 10:00:00,2025-04-13 16:56:05,High,Network,Email,Infrastructure,Resolved,0.83,6.93,8,No,No,4.0
+HD100314,2025-04-13 15:00:00,2025-04-14 02:43:14,High,Network,Phone,Infrastructure,Resolved,1.71,11.72,8,Yes,No,4.0
+HD100152,2025-04-13 18:00:00,2025-04-13 23:09:18,Critical,Hardware,Web Portal,IT Support,Resolved,0.28,5.16,4,Yes,No,3.0
+HD100814,2025-04-14 08:15:00,2025-04-14 11:32:35,Critical,Account Access,Live Chat,Infrastructure,Resolved,0.17,3.29,4,No,No,4.0
+HD100573,2025-04-14 13:30:00,2025-04-15 11:57:39,Medium,Software Issue,Email,Applications,Resolved,1.46,22.46,24,No,No,4.0
+HD100299,2025-04-14 16:30:00,2025-04-14 22:31:25,Critical,Hardware,Web Portal,IT Support,Resolved,0.33,6.02,4,Yes,No,3.0
+HD100534,2025-04-14 18:45:00,2025-04-14 22:59:28,Critical,Account Access,Web Portal,Applications,Resolved,0.35,4.24,4,Yes,No,5.0
+HD100450,2025-04-15 12:15:00,2025-04-17 04:04:06,Medium,Billing,Email,Applications,Resolved,6.12,39.82,24,Yes,No,3.0
+HD100841,2025-04-16 09:45:00,2025-04-16 22:25:42,Low,Network,Live Chat,Applications,Resolved,1.32,12.68,48,No,Yes,3.0
+HD100096,2025-04-16 11:45:00,2025-04-17 17:38:45,Medium,Account Access,Email,Applications,Resolved,3.52,29.9,24,Yes,No,3.0
+HD100660,2025-04-16 17:15:00,,High,Account Access,Email,Infrastructure,Pending,0.98,,8,Yes,No,
+HD100855,2025-04-16 18:15:00,2025-04-17 07:47:38,Medium,Network,Email,IT Support,Resolved,5.13,13.54,24,No,No,5.0
+HD100495,2025-04-16 19:45:00,2025-04-18 22:26:38,Low,Account Access,Email,Customer Operations,Resolved,5.42,50.69,48,Yes,No,4.0
+HD100481,2025-04-16 21:45:00,2025-04-18 00:43:23,Medium,Hardware,Web Portal,IT Support,Resolved,2.24,26.97,24,Yes,No,4.0
+HD100342,2025-04-17 17:15:00,2025-04-17 21:39:36,Critical,Billing,Email,IT Support,Resolved,0.36,4.41,4,Yes,No,3.0
+HD100271,2025-04-18 11:00:00,2025-04-19 19:08:24,Medium,Data Request,Live Chat,Customer Operations,Resolved,2.25,32.14,24,Yes,No,4.0
+HD100154,2025-04-18 11:45:00,2025-04-19 03:37:21,Low,Account Access,Web Portal,IT Support,Resolved,3.47,15.87,48,No,No,5.0
+HD100796,2025-04-18 12:15:00,2025-04-19 03:53:47,Medium,Network,Email,Infrastructure,Resolved,1.99,15.65,24,No,No,5.0
+HD100419,2025-04-19 11:00:00,2025-04-19 18:12:40,Critical,Account Access,Email,IT Support,Resolved,0.21,7.21,4,Yes,No,4.0
+HD100638,2025-04-19 13:15:00,,High,Software Issue,Phone,Infrastructure,Open,0.3,,8,Yes,No,
+HD100263,2025-04-20 08:30:00,2025-04-20 23:26:36,Medium,Account Access,Email,IT Support,Resolved,2.42,14.94,24,No,No,4.0
+HD100928,2025-04-20 09:00:00,2025-04-20 21:00:27,Medium,Billing,Web Portal,Infrastructure,Resolved,2.06,12.01,24,No,No,5.0
+HD100442,2025-04-20 17:00:00,2025-04-20 21:57:26,High,Account Access,Email,Infrastructure,Resolved,0.75,4.96,8,No,No,4.0
+HD100353,2025-04-20 18:00:00,2025-04-21 10:24:03,High,Account Access,Web Portal,Infrastructure,Resolved,0.47,16.4,8,Yes,No,4.0
+HD100971,2025-04-20 19:15:00,2025-04-22 03:59:29,Medium,Data Request,Web Portal,Applications,Resolved,2.92,32.74,24,Yes,No,4.0
+HD100136,2025-04-21 09:00:00,2025-04-23 12:22:21,Medium,Network,Email,Applications,Resolved,1.41,51.37,24,Yes,No,4.0
+HD100802,2025-04-21 14:30:00,2025-04-22 07:23:40,Medium,Software Issue,Email,Infrastructure,Resolved,1.55,16.89,24,No,No,5.0
+HD100190,2025-04-21 14:45:00,2025-04-22 13:51:59,Low,Software Issue,Web Portal,Applications,Resolved,13.17,23.12,48,No,No,3.0
+HD100307,2025-04-21 16:15:00,2025-04-22 09:29:07,Medium,Account Access,Web Portal,Customer Operations,Resolved,1.18,17.24,24,No,No,5.0
+HD100226,2025-04-22 08:45:00,2025-04-23 00:37:46,High,Billing,Live Chat,Applications,Resolved,0.56,15.88,8,Yes,No,3.0
+HD100952,2025-04-22 15:00:00,2025-04-23 05:55:08,Low,Data Request,Phone,Applications,Resolved,7.41,14.92,48,No,Yes,2.0
+HD100239,2025-04-23 12:45:00,2025-04-24 03:19:33,Medium,Software Issue,Web Portal,Applications,Resolved,4.94,14.58,24,No,No,4.0
+HD100526,2025-04-24 11:00:00,2025-04-24 14:45:33,High,Software Issue,Web Portal,Customer Operations,Resolved,0.89,3.76,8,No,No,3.0
+HD100333,2025-04-24 12:00:00,2025-04-25 10:18:31,Low,Account Access,Email,IT Support,Resolved,3.4,22.31,48,No,No,4.0
+HD100400,2025-04-24 14:30:00,,Medium,Network,Phone,IT Support,Pending,4.79,,24,Yes,No,
+HD100748,2025-04-25 10:45:00,2025-04-25 17:23:47,High,Billing,Web Portal,Customer Operations,Resolved,0.79,6.65,8,No,No,4.0
+HD100088,2025-04-25 12:00:00,2025-04-30 12:00:00,Medium,Hardware,Web Portal,Applications,Resolved,3.81,120.0,24,Yes,No,4.0
+HD100447,2025-04-25 16:15:00,2025-04-26 03:37:35,Critical,Network,Web Portal,Customer Operations,Resolved,0.23,11.38,4,Yes,Yes,3.0
+HD100749,2025-04-25 18:45:00,2025-04-25 22:17:40,Medium,Software Issue,Live Chat,Customer Operations,Resolved,2.39,3.54,24,No,No,4.0
+HD100968,2025-04-26 10:00:00,2025-04-26 14:04:54,High,Account Access,Email,IT Support,Resolved,0.63,4.08,8,No,No,4.0
+HD100988,2025-04-26 13:00:00,2025-04-28 06:09:32,Medium,Hardware,Email,Applications,Resolved,3.46,41.16,24,Yes,No,3.0
+HD100309,2025-04-26 14:00:00,2025-04-28 08:37:16,Medium,Hardware,Live Chat,IT Support,Resolved,2.31,42.62,24,Yes,No,4.0
+HD100799,2025-04-26 16:00:00,2025-04-29 08:38:24,Medium,Software Issue,Live Chat,Infrastructure,Resolved,1.62,64.64,24,Yes,No,4.0
+HD100368,2025-04-26 17:15:00,2025-04-27 09:49:55,Medium,Network,Web Portal,Infrastructure,Resolved,4.14,16.58,24,No,Yes,4.0
+HD100338,2025-04-26 21:00:00,2025-04-27 16:40:21,Medium,Data Request,Email,Infrastructure,Resolved,3.95,19.67,24,No,No,4.0
+HD100403,2025-04-27 08:00:00,2025-04-28 02:36:48,Medium,Hardware,Email,Applications,Resolved,3.39,18.61,24,No,No,5.0
+HD100554,2025-04-27 10:30:00,2025-04-28 02:01:04,Low,Hardware,Phone,IT Support,Resolved,2.42,15.52,48,No,No,5.0
+HD100525,2025-04-27 15:15:00,2025-04-30 22:02:24,Low,Hardware,Phone,IT Support,Resolved,7.33,78.79,48,Yes,No,2.0
+HD100321,2025-04-28 09:00:00,2025-04-28 10:24:56,Critical,Account Access,Phone,IT Support,Resolved,0.27,1.42,4,No,No,4.0
+HD100607,2025-04-28 09:15:00,2025-05-02 10:23:32,Medium,Account Access,Live Chat,IT Support,Resolved,2.71,97.14,24,Yes,No,4.0
+HD100595,2025-04-28 15:00:00,2025-04-29 10:34:29,Medium,Account Access,Email,Applications,Resolved,5.61,19.57,24,No,No,4.0
+HD100167,2025-04-28 17:30:00,2025-04-30 21:47:10,Low,Account Access,Email,Applications,Resolved,4.33,52.29,48,Yes,No,3.0
+HD100066,2025-04-29 15:30:00,2025-05-01 21:12:08,Low,Hardware,Phone,Applications,Resolved,4.41,53.7,48,Yes,No,3.0
+HD100646,2025-04-30 12:30:00,2025-05-01 20:40:30,Low,Network,Live Chat,IT Support,Resolved,3.22,32.18,48,No,No,5.0
+HD100632,2025-04-30 14:30:00,2025-05-01 08:00:08,Medium,Data Request,Web Portal,IT Support,Resolved,0.9,17.5,24,No,Yes,4.0
+HD100254,2025-05-01 13:15:00,2025-05-03 11:30:27,Medium,Hardware,Web Portal,Infrastructure,Resolved,2.35,46.26,24,Yes,No,2.0
+HD100077,2025-05-01 18:00:00,2025-05-03 05:11:13,Low,Software Issue,Web Portal,Applications,Resolved,4.5,35.19,48,No,Yes,3.0
+HD100294,2025-05-02 09:15:00,,Medium,Hardware,Web Portal,Infrastructure,Open,3.99,,24,Yes,No,
+HD100487,2025-05-02 12:15:00,2025-05-04 09:46:08,Low,Network,Phone,Customer Operations,Resolved,6.7,45.52,48,No,Yes,3.0
+HD100738,2025-05-02 13:30:00,2025-05-04 06:29:09,Medium,Network,Email,Infrastructure,Resolved,4.16,40.99,24,Yes,No,3.0
+HD100169,2025-05-03 11:45:00,2025-05-04 10:17:58,Medium,Account Access,Web Portal,IT Support,Resolved,2.26,22.55,24,No,No,3.0
+HD100371,2025-05-03 16:45:00,2025-05-04 09:37:08,Medium,Data Request,Email,IT Support,Resolved,1.35,16.87,24,No,No,3.0
+HD100627,2025-05-04 14:45:00,2025-05-05 01:40:35,Medium,Data Request,Live Chat,Infrastructure,Resolved,2.23,10.93,24,No,No,5.0
+HD100199,2025-05-04 15:45:00,2025-05-04 22:52:42,High,Account Access,Email,Infrastructure,Resolved,1.43,7.13,8,No,No,5.0
+HD100991,2025-05-06 09:45:00,2025-05-07 15:24:36,Low,Data Request,Email,IT Support,Resolved,16.03,29.66,48,No,No,4.0
+HD100197,2025-05-06 16:00:00,2025-05-06 20:17:41,Critical,Hardware,Email,Applications,Resolved,0.8,4.29,4,Yes,No,3.0
+HD100268,2025-05-07 08:30:00,2025-05-08 00:11:41,Medium,Network,Phone,Customer Operations,Resolved,1.86,15.69,24,No,No,5.0
+HD100139,2025-05-07 17:15:00,2025-05-08 14:05:10,Medium,Billing,Phone,IT Support,Resolved,1.12,20.84,24,No,No,4.0
+HD100979,2025-05-09 14:30:00,2025-05-11 23:31:50,Medium,Hardware,Phone,IT Support,Resolved,2.52,57.03,24,Yes,No,3.0
+HD100044,2025-05-10 21:30:00,2025-05-11 23:10:17,Low,Hardware,Live Chat,Applications,Resolved,7.59,25.67,48,No,No,4.0
+HD100521,2025-05-11 18:45:00,,High,Hardware,Email,Applications,Pending,0.84,,8,Yes,No,
+HD100765,2025-05-12 14:15:00,2025-05-13 04:10:38,High,Account Access,Web Portal,Applications,Resolved,0.95,13.93,8,Yes,No,3.0
+HD100998,2025-05-12 15:45:00,2025-05-13 05:23:46,High,Hardware,Web Portal,Infrastructure,Resolved,1.41,13.65,8,Yes,No,4.0
+HD100053,2025-05-13 10:45:00,2025-05-14 12:07:13,Medium,Network,Web Portal,Applications,Resolved,1.02,25.37,24,Yes,Yes,3.0
+HD100746,2025-05-13 11:45:00,2025-05-14 16:38:21,Low,Network,Email,IT Support,Resolved,2.63,28.89,48,No,No,5.0
+HD100194,2025-05-13 12:00:00,,Critical,Network,Phone,Infrastructure,Pending,0.13,,4,Yes,No,
+HD100301,2025-05-13 16:30:00,2025-05-14 23:56:56,Low,Data Request,Web Portal,Applications,Resolved,3.98,31.45,48,No,No,4.0
+HD100201,2025-05-14 11:45:00,2025-05-14 22:48:48,High,Network,Email,IT Support,Resolved,1.13,11.06,8,Yes,No,3.0
+HD100063,2025-05-14 17:15:00,2025-05-15 01:11:18,Medium,Software Issue,Email,IT Support,Resolved,2.46,7.94,24,No,Yes,5.0
+HD100630,2025-05-14 21:45:00,2025-05-15 05:21:43,High,Account Access,Email,IT Support,Resolved,0.71,7.61,8,No,No,4.0
+HD100393,2025-05-15 11:45:00,2025-05-16 08:30:34,Medium,Data Request,Web Portal,Customer Operations,Resolved,2.64,20.76,24,No,No,5.0
+HD100628,2025-05-15 16:00:00,2025-05-16 02:55:05,Medium,Network,Email,Infrastructure,Resolved,2.28,10.92,24,No,No,3.0
+HD100068,2025-05-16 09:30:00,2025-05-17 19:02:57,Low,Account Access,Phone,Applications,Resolved,5.6,33.55,48,No,Yes,4.0
+HD100022,2025-05-16 12:00:00,2025-05-16 21:37:06,High,Network,Email,Customer Operations,Resolved,0.65,9.62,8,Yes,No,3.0
+HD100332,2025-05-16 14:45:00,2025-05-17 06:20:33,Medium,Software Issue,Live Chat,Infrastructure,Resolved,1.47,15.59,24,No,No,3.0
+HD100909,2025-05-16 18:00:00,2025-05-18 12:00:52,Low,Hardware,Phone,IT Support,Resolved,9.83,42.01,48,No,No,4.0
+HD100498,2025-05-17 08:15:00,2025-05-17 14:02:24,High,Network,Web Portal,IT Support,Resolved,1.16,5.79,8,No,No,4.0
+HD100576,2025-05-17 12:30:00,2025-05-19 01:07:30,Medium,Software Issue,Email,IT Support,Resolved,2.66,36.63,24,Yes,No,4.0
+HD100374,2025-05-17 12:30:00,2025-05-17 21:04:06,High,Account Access,Email,Infrastructure,Resolved,1.52,8.57,8,Yes,No,4.0
+HD100770,2025-05-18 14:15:00,2025-05-19 14:01:15,Low,Network,Phone,Infrastructure,Resolved,1.81,23.77,48,No,No,5.0
+HD100913,2025-05-18 17:00:00,2025-05-19 01:25:33,Medium,Billing,Web Portal,Applications,Resolved,2.38,8.43,24,No,No,5.0
+HD100379,2025-05-19 15:45:00,2025-05-20 12:40:24,High,Hardware,Live Chat,IT Support,Resolved,1.46,20.92,8,Yes,No,2.0
+HD100634,2025-05-19 16:45:00,2025-05-19 21:44:36,Medium,Software Issue,Email,IT Support,Resolved,3.99,4.99,24,No,No,4.0
+HD100758,2025-05-20 17:30:00,2025-05-21 05:45:56,Medium,Software Issue,Live Chat,Applications,Resolved,5.32,12.27,24,No,Yes,4.0
+HD100188,2025-05-20 20:15:00,2025-05-21 12:29:23,Medium,Billing,Email,Applications,Resolved,4.33,16.24,24,No,No,3.0
+HD100614,2025-05-21 19:00:00,2025-05-22 12:00:50,Low,Data Request,Web Portal,Infrastructure,Resolved,7.09,17.01,48,No,No,5.0
+HD100094,2025-05-22 15:00:00,,High,Data Request,Email,Applications,Pending,0.78,,8,Yes,No,
+HD100809,2025-05-23 09:30:00,,High,Data Request,Web Portal,IT Support,Pending,0.9,,8,Yes,No,
+HD100552,2025-05-24 09:30:00,2025-05-25 00:10:10,Medium,Hardware,Phone,IT Support,Resolved,4.15,14.67,24,No,No,5.0
+HD100440,2025-05-26 09:45:00,2025-05-26 21:02:27,Medium,Hardware,Email,IT Support,Resolved,1.8,11.29,24,No,No,4.0
+HD100957,2025-05-27 10:30:00,2025-05-27 21:24:36,High,Data Request,Live Chat,Applications,Resolved,1.03,10.91,8,Yes,No,3.0
+HD100027,2025-05-27 20:00:00,,Low,Software Issue,Web Portal,Applications,In Progress,4.9,,48,Yes,No,
+HD100942,2025-05-28 08:15:00,2025-05-28 23:07:53,High,Account Access,Email,Infrastructure,Resolved,0.38,14.88,8,Yes,No,3.0
+HD100585,2025-05-28 20:45:00,2025-05-29 11:05:56,Critical,Data Request,Phone,Infrastructure,Resolved,0.39,14.35,4,Yes,No,3.0
+HD100164,2025-05-29 09:15:00,2025-05-30 10:08:25,Medium,Network,Web Portal,Applications,Resolved,5.68,24.89,24,Yes,No,4.0
+HD100687,2025-05-29 12:00:00,2025-05-29 13:35:04,High,Software Issue,Email,IT Support,Resolved,1.21,1.58,8,No,Yes,4.0
+HD100163,2025-05-30 10:00:00,2025-05-30 17:33:04,Medium,Account Access,Live Chat,IT Support,Resolved,2.56,7.55,24,No,No,5.0
+HD100144,2025-05-30 11:30:00,2025-06-01 06:15:36,Low,Account Access,Web Portal,Customer Operations,Resolved,7.38,42.76,48,No,No,5.0
+HD100962,2025-05-30 14:45:00,2025-06-02 02:28:02,Low,Account Access,Email,IT Support,Resolved,11.97,59.72,48,Yes,No,3.0
+HD100065,2025-05-30 15:30:00,2025-05-31 08:19:52,Medium,Software Issue,Email,Customer Operations,Resolved,1.19,16.83,24,No,No,4.0
+HD100373,2025-05-30 20:15:00,2025-05-31 12:30:30,Medium,Billing,Web Portal,IT Support,Resolved,3.08,16.26,24,No,No,5.0
+HD100960,2025-05-31 12:00:00,2025-06-01 03:36:17,Low,Software Issue,Phone,IT Support,Resolved,8.65,15.6,48,No,No,4.0
+HD100496,2025-05-31 13:30:00,2025-06-01 18:30:33,Medium,Billing,Web Portal,IT Support,Resolved,2.05,29.01,24,Yes,No,4.0
+HD100907,2025-05-31 20:30:00,2025-06-04 19:11:46,Low,Billing,Live Chat,Infrastructure,Resolved,5.72,94.7,48,Yes,No,4.0
+HD100248,2025-06-01 13:00:00,2025-06-02 00:15:53,Medium,Billing,Email,IT Support,Resolved,3.4,11.26,24,No,No,4.0
+HD100572,2025-06-01 15:45:00,2025-06-03 16:40:45,Medium,Account Access,Live Chat,IT Support,Resolved,3.78,48.93,24,Yes,No,4.0
+HD100275,2025-06-02 08:00:00,2025-06-02 23:04:32,Low,Network,Email,Applications,Resolved,3.27,15.08,48,No,No,5.0
+HD100464,2025-06-02 09:00:00,,Medium,Software Issue,Live Chat,Infrastructure,Pending,5.36,,24,Yes,No,
+HD100624,2025-06-02 10:15:00,2025-06-03 07:05:33,Low,Billing,Live Chat,Infrastructure,Resolved,6.02,20.84,48,No,No,4.0
+HD100425,2025-06-02 10:30:00,,Low,Account Access,Web Portal,Customer Operations,Pending,4.02,,48,Yes,No,
+HD100972,2025-06-02 10:45:00,2025-06-02 19:20:20,Medium,Account Access,Email,IT Support,Resolved,3.39,8.59,24,No,No,4.0
+HD100165,2025-06-02 12:00:00,2025-06-03 19:47:12,Low,Network,Web Portal,Infrastructure,Resolved,10.17,31.79,48,No,No,4.0
+HD100732,2025-06-02 15:45:00,2025-06-04 07:23:23,Medium,Data Request,Live Chat,Customer Operations,Resolved,1.98,39.64,24,Yes,No,2.0
+HD100929,2025-06-02 17:30:00,2025-06-03 22:42:07,Medium,Account Access,Phone,Customer Operations,Resolved,1.95,29.2,24,Yes,No,3.0
+HD100777,2025-06-04 10:30:00,,Medium,Network,Web Portal,Infrastructure,In Progress,2.0,,24,Yes,No,
+HD100500,2025-06-05 11:15:00,2025-06-07 23:01:23,Medium,Billing,Phone,IT Support,Resolved,2.0,59.77,24,Yes,No,3.0
+HD100547,2025-06-06 10:15:00,2025-06-07 00:38:39,Low,Hardware,Live Chat,Customer Operations,Resolved,1.09,14.39,48,No,No,4.0
+HD100954,2025-06-06 19:15:00,,Low,Network,Live Chat,IT Support,Open,1.1,,48,Yes,No,
+HD100473,2025-06-07 09:30:00,2025-06-07 15:46:51,Medium,Hardware,Web Portal,Customer Operations,Resolved,2.29,6.28,24,No,No,4.0
+HD100238,2025-06-07 11:45:00,,Medium,Software Issue,Live Chat,IT Support,In Progress,3.08,,24,Yes,No,
+HD100795,2025-06-07 12:45:00,2025-06-08 11:50:07,Low,Hardware,Email,Infrastructure,Resolved,2.72,23.09,48,No,No,5.0
+HD100994,2025-06-07 17:15:00,2025-06-08 11:23:02,Medium,Software Issue,Web Portal,Customer Operations,Resolved,1.66,18.13,24,No,No,5.0
+HD100633,2025-06-08 09:00:00,,Low,Hardware,Email,Applications,Open,2.75,,48,Yes,No,
+HD100407,2025-06-08 14:15:00,2025-06-09 07:20:48,Medium,Hardware,Live Chat,Applications,Resolved,6.96,17.1,24,No,No,4.0
+HD100005,2025-06-08 14:30:00,2025-06-08 22:47:44,High,Account Access,Web Portal,IT Support,Resolved,0.58,8.3,8,Yes,No,3.0
+HD100621,2025-06-08 15:45:00,2025-06-09 15:46:40,Low,Network,Email,Applications,Resolved,5.34,24.03,48,No,No,4.0
+HD100435,2025-06-08 17:00:00,2025-06-09 00:58:50,Medium,Account Access,Web Portal,Infrastructure,Resolved,2.21,7.98,24,No,No,5.0
+HD100155,2025-06-08 18:00:00,2025-06-10 05:03:57,Medium,Account Access,Web Portal,IT Support,Resolved,5.64,35.07,24,Yes,No,3.0
+HD100091,2025-06-08 19:15:00,2025-06-09 00:48:25,Medium,Billing,Email,Applications,Resolved,4.22,5.56,24,No,No,3.0
+HD100354,2025-06-08 19:30:00,2025-06-09 10:25:17,Medium,Software Issue,Email,Infrastructure,Resolved,1.11,14.92,24,No,No,5.0
+HD100082,2025-06-09 14:45:00,,High,Account Access,Email,Applications,Pending,0.98,,8,Yes,No,
+HD100756,2025-06-09 18:15:00,2025-06-10 23:37:29,Low,Software Issue,Web Portal,Infrastructure,Resolved,7.9,29.37,48,No,No,5.0
+HD100140,2025-06-09 18:15:00,2025-06-10 23:13:39,Low,Software Issue,Phone,Customer Operations,Resolved,3.06,28.98,48,No,No,5.0
+HD100298,2025-06-10 10:45:00,2025-06-10 20:15:19,Critical,Hardware,Web Portal,IT Support,Resolved,0.18,9.51,4,Yes,No,4.0
+HD100004,2025-06-10 14:45:00,2025-06-10 20:54:44,Medium,Network,Email,IT Support,Resolved,3.26,6.16,24,No,No,3.0
+HD100121,2025-06-10 17:30:00,2025-06-11 02:14:36,High,Account Access,Live Chat,Infrastructure,Resolved,0.63,8.74,8,Yes,No,3.0
+HD100935,2025-06-11 10:00:00,2025-06-12 00:21:05,Medium,Hardware,Web Portal,IT Support,Resolved,1.82,14.35,24,No,No,5.0
+HD100030,2025-06-11 11:45:00,2025-06-13 18:18:22,Medium,Software Issue,Live Chat,IT Support,Resolved,2.03,54.56,24,Yes,Yes,3.0
+HD100800,2025-06-11 12:00:00,2025-06-16 12:00:00,Low,Software Issue,Phone,Applications,Resolved,8.21,120.0,48,Yes,No,4.0
+HD100285,2025-06-11 21:15:00,2025-06-12 04:24:25,High,Account Access,Live Chat,IT Support,Resolved,1.94,7.16,8,No,Yes,4.0
+HD100869,2025-06-12 10:00:00,2025-06-14 16:29:19,Low,Network,Web Portal,IT Support,Resolved,4.26,54.49,48,Yes,No,4.0
+HD100689,2025-06-12 10:45:00,2025-06-12 20:47:09,High,Network,Live Chat,Infrastructure,Resolved,0.93,10.04,8,Yes,Yes,3.0
+HD100047,2025-06-12 12:30:00,2025-06-13 17:10:46,Medium,Hardware,Email,IT Support,Resolved,2.57,28.68,24,Yes,No,4.0
+HD100186,2025-06-12 12:45:00,2025-06-12 19:49:08,High,Account Access,Phone,Customer Operations,Resolved,1.19,7.07,8,No,No,5.0
+HD100923,2025-06-12 13:15:00,2025-06-12 21:07:59,High,Software Issue,Email,Infrastructure,Resolved,0.43,7.88,8,No,No,4.0
+HD100267,2025-06-13 10:30:00,,Medium,Account Access,Web Portal,IT Support,Open,1.64,,24,Yes,No,
+HD100883,2025-06-13 14:30:00,2025-06-14 15:49:18,Medium,Network,Web Portal,Infrastructure,Resolved,0.64,25.32,24,Yes,No,3.0
+HD100219,2025-06-13 15:45:00,2025-06-14 09:26:32,Low,Software Issue,Live Chat,IT Support,Resolved,9.82,17.69,48,No,No,3.0
+HD100031,2025-06-14 16:30:00,2025-06-15 10:49:33,Critical,Billing,Web Portal,IT Support,Resolved,0.16,18.33,4,Yes,No,3.0
+HD100020,2025-06-14 17:30:00,2025-06-15 07:43:27,Medium,Software Issue,Phone,Applications,Resolved,2.2,14.22,24,No,No,5.0
+HD100214,2025-06-14 18:45:00,2025-06-14 22:05:13,Medium,Hardware,Email,Customer Operations,Resolved,0.71,3.34,24,No,No,4.0
+HD100506,2025-06-15 12:45:00,2025-06-15 15:21:10,Critical,Hardware,Web Portal,Applications,Resolved,0.45,2.6,4,No,No,5.0
+HD100833,2025-06-15 14:45:00,2025-06-16 03:46:14,Medium,Software Issue,Phone,IT Support,Resolved,3.92,13.02,24,No,No,3.0
+HD100792,2025-06-15 15:00:00,2025-06-15 19:54:41,High,Software Issue,Email,Infrastructure,Resolved,0.77,4.91,8,No,No,4.0
+HD100871,2025-06-16 09:00:00,2025-06-16 23:30:54,Medium,Software Issue,Web Portal,Infrastructure,Resolved,1.48,14.52,24,No,Yes,4.0
+HD100205,2025-06-16 11:15:00,2025-06-17 14:36:24,Medium,Data Request,Phone,IT Support,Resolved,4.18,27.36,24,Yes,No,4.0
+HD100537,2025-06-16 12:00:00,2025-06-17 03:22:43,Low,Software Issue,Phone,IT Support,Resolved,3.28,15.38,48,No,No,4.0
+HD100222,2025-06-16 13:15:00,2025-06-16 22:02:53,Medium,Billing,Email,Applications,Resolved,4.05,8.8,24,No,No,5.0
+HD100798,2025-06-17 10:00:00,2025-06-17 15:32:55,Medium,Billing,Web Portal,Customer Operations,Resolved,2.84,5.55,24,No,No,4.0
+HD100905,2025-06-17 10:45:00,2025-06-19 23:32:01,Medium,Software Issue,Phone,Applications,Resolved,3.39,60.78,24,Yes,No,4.0
+HD100335,2025-06-17 16:00:00,2025-06-18 23:14:39,Medium,Software Issue,Live Chat,Applications,Resolved,1.83,31.24,24,Yes,No,4.0
+HD100916,2025-06-17 17:00:00,2025-06-18 02:24:08,High,Software Issue,Phone,Infrastructure,Resolved,0.44,9.4,8,Yes,No,3.0
+HD100114,2025-06-17 21:45:00,2025-06-18 15:47:36,Medium,Network,Web Portal,Customer Operations,Resolved,0.9,18.04,24,No,No,4.0
+HD100485,2025-06-18 10:15:00,2025-06-20 00:01:37,Low,Network,Live Chat,Customer Operations,Resolved,10.15,37.78,48,No,No,5.0
+HD100176,2025-06-18 12:30:00,2025-06-19 14:07:55,Medium,Account Access,Web Portal,IT Support,Resolved,1.59,25.63,24,Yes,No,3.0
+HD100612,2025-06-18 13:30:00,2025-06-19 05:07:25,Low,Software Issue,Email,Infrastructure,Resolved,3.53,15.62,48,No,No,4.0
+HD100073,2025-06-18 14:00:00,2025-06-18 17:34:15,High,Billing,Web Portal,Applications,Resolved,1.77,3.57,8,No,No,5.0
+HD100647,2025-06-18 16:30:00,2025-06-19 04:18:53,Medium,Software Issue,Live Chat,Applications,Resolved,1.66,11.81,24,No,No,5.0
+HD100939,2025-06-18 19:30:00,2025-06-19 02:49:59,High,Hardware,Web Portal,Infrastructure,Resolved,1.09,7.33,8,No,No,5.0
+HD100231,2025-06-19 11:45:00,2025-06-20 02:13:39,Medium,Software Issue,Live Chat,Infrastructure,Resolved,3.95,14.48,24,No,No,4.0
+HD100710,2025-06-20 13:45:00,2025-06-22 06:22:09,Medium,Network,Web Portal,Infrastructure,Resolved,3.56,40.62,24,Yes,No,3.0
+HD100277,2025-06-20 15:00:00,,Medium,Hardware,Web Portal,Applications,In Progress,13.18,,24,Yes,No,
+HD100054,2025-06-20 18:15:00,2025-06-22 07:02:30,Low,Billing,Web Portal,IT Support,Resolved,3.15,36.79,48,No,No,4.0
+HD100474,2025-06-20 19:45:00,2025-06-21 01:12:30,Medium,Software Issue,Email,IT Support,Resolved,4.37,5.46,24,No,Yes,4.0
+HD100124,2025-06-21 13:30:00,2025-06-22 03:58:07,High,Hardware,Web Portal,Applications,Resolved,1.0,14.47,8,Yes,No,4.0
+HD100070,2025-06-21 14:00:00,2025-06-22 01:28:44,Medium,Hardware,Email,Applications,Resolved,3.91,11.48,24,No,No,5.0
+HD100367,2025-06-21 18:30:00,2025-06-22 00:59:58,High,Network,Web Portal,Applications,Resolved,0.48,6.5,8,No,Yes,5.0
+HD100290,2025-06-22 15:00:00,2025-06-23 01:41:28,Medium,Software Issue,Web Portal,Infrastructure,Resolved,3.5,10.69,24,No,No,4.0
+HD100109,2025-06-22 16:45:00,2025-06-23 16:40:15,Medium,Account Access,Live Chat,Applications,Resolved,2.8,23.92,24,No,No,5.0
+HD100519,2025-06-23 08:30:00,2025-06-23 22:27:58,Medium,Hardware,Phone,IT Support,Resolved,2.41,13.97,24,No,No,4.0
+HD100944,2025-06-23 09:45:00,2025-06-23 17:12:07,High,Network,Live Chat,Infrastructure,Resolved,1.28,7.45,8,No,No,4.0
+HD100709,2025-06-23 11:15:00,2025-06-23 17:34:23,High,Software Issue,Email,IT Support,Resolved,0.19,6.32,8,No,Yes,4.0
+HD100974,2025-06-23 14:15:00,,Low,Account Access,Live Chat,Customer Operations,Open,2.6,,48,Yes,No,
+HD100076,2025-06-23 14:30:00,2025-06-24 20:04:41,Medium,Data Request,Web Portal,IT Support,Resolved,1.85,29.58,24,Yes,No,4.0
+HD100973,2025-06-24 09:00:00,,High,Hardware,Email,Applications,In Progress,1.54,,8,Yes,No,
+HD100622,2025-06-24 09:00:00,2025-06-28 04:59:40,Low,Software Issue,Live Chat,IT Support,Resolved,0.95,91.99,48,Yes,No,3.0
+HD100785,2025-06-24 19:45:00,2025-06-25 01:44:54,High,Hardware,Live Chat,IT Support,Resolved,0.24,6.0,8,No,No,4.0
+HD100768,2025-06-24 20:30:00,2025-06-25 08:15:52,Medium,Software Issue,Web Portal,Infrastructure,Resolved,2.12,11.76,24,No,No,4.0
+HD100644,2025-06-25 17:15:00,2025-06-28 01:44:37,Low,Account Access,Email,Applications,Resolved,3.35,56.49,48,Yes,No,3.0
+HD100276,2025-06-26 18:45:00,2025-06-26 20:02:23,Critical,Billing,Email,Infrastructure,Resolved,0.26,1.29,4,No,No,3.0
+HD100282,2025-06-27 19:45:00,,High,Account Access,Web Portal,IT Support,Pending,1.32,,8,Yes,No,
+HD100651,2025-06-28 10:00:00,2025-06-30 01:15:00,Low,Software Issue,Live Chat,Customer Operations,Resolved,5.9,39.25,48,No,No,5.0
+HD100444,2025-06-28 13:00:00,,Medium,Software Issue,Live Chat,Infrastructure,Open,1.96,,24,Yes,No,
+HD100729,2025-06-28 19:15:00,2025-06-29 18:20:26,Medium,Network,Web Portal,Customer Operations,Resolved,1.48,23.09,24,No,No,5.0
+HD100235,2025-06-29 09:30:00,2025-06-30 19:46:48,Medium,Account Access,Email,Infrastructure,Resolved,1.22,34.28,24,Yes,No,2.0
+HD100563,2025-06-29 11:15:00,2025-06-30 04:41:09,Medium,Data Request,Email,IT Support,Resolved,2.8,17.44,24,No,No,4.0
+HD100718,2025-06-29 14:15:00,2025-07-01 07:29:30,Low,Billing,Web Portal,Customer Operations,Resolved,4.95,41.24,48,No,No,5.0
+HD100284,2025-06-29 15:00:00,2025-06-30 04:25:27,Medium,Account Access,Email,Applications,Resolved,1.96,13.42,24,No,No,5.0
+HD100203,2025-06-30 10:45:00,2025-07-04 02:01:25,Low,Data Request,Email,IT Support,Resolved,11.92,87.27,48,Yes,No,3.0
+HD100252,2025-06-30 12:30:00,2025-07-01 07:31:05,Low,Hardware,Email,IT Support,Resolved,5.54,19.02,48,No,No,3.0
+HD100185,2025-06-30 15:30:00,,Medium,Account Access,Live Chat,IT Support,In Progress,3.42,,24,Yes,No,
+HD100183,2025-07-01 08:30:00,2025-07-03 10:11:52,Low,Hardware,Phone,IT Support,Resolved,3.96,49.7,48,Yes,No,5.0
+HD100055,2025-07-01 08:45:00,2025-07-02 03:26:41,Medium,Network,Phone,Infrastructure,Resolved,2.19,18.69,24,No,No,5.0
+HD100453,2025-07-02 11:15:00,2025-07-04 19:47:26,Medium,Account Access,Web Portal,Infrastructure,Resolved,1.92,56.54,24,Yes,No,3.0
+HD100180,2025-07-02 12:00:00,2025-07-03 16:49:02,Low,Hardware,Live Chat,Applications,Resolved,9.41,28.82,48,No,No,4.0
+HD100406,2025-07-02 15:15:00,2025-07-03 12:06:47,High,Billing,Web Portal,Infrastructure,Resolved,1.12,20.86,8,Yes,No,3.0
+HD100021,2025-07-02 18:15:00,,Medium,Software Issue,Email,Customer Operations,In Progress,3.87,,24,Yes,No,
+HD100405,2025-07-02 20:15:00,2025-07-04 11:53:35,Low,Billing,Web Portal,Applications,Resolved,3.72,39.64,48,No,No,4.0
+HD100667,2025-07-03 17:30:00,2025-07-06 14:02:18,Low,Software Issue,Phone,IT Support,Resolved,6.93,68.54,48,Yes,No,4.0
+HD100876,2025-07-04 09:30:00,2025-07-05 04:45:21,High,Software Issue,Web Portal,Applications,Resolved,0.63,19.26,8,Yes,No,4.0
+HD100115,2025-07-04 11:15:00,2025-07-04 15:07:04,Critical,Hardware,Phone,IT Support,Resolved,0.48,3.87,4,No,No,4.0
+HD100420,2025-07-04 14:15:00,2025-07-09 14:15:00,Low,Billing,Web Portal,Applications,Resolved,3.91,120.0,48,Yes,No,4.0
+HD100556,2025-07-04 15:15:00,2025-07-05 07:39:28,Medium,Billing,Phone,Customer Operations,Resolved,1.65,16.41,24,No,No,5.0
+HD100159,2025-07-04 15:30:00,2025-07-05 08:24:46,Medium,Data Request,Web Portal,Applications,Resolved,2.68,16.91,24,No,No,4.0
+HD100629,2025-07-04 15:45:00,2025-07-05 11:02:12,High,Network,Email,IT Support,Resolved,0.38,19.29,8,Yes,No,3.0
+HD100445,2025-07-05 13:45:00,,Medium,Billing,Email,Customer Operations,In Progress,2.99,,24,Yes,No,
+HD100897,2025-07-05 14:30:00,2025-07-09 11:09:55,Low,Software Issue,Email,IT Support,Resolved,3.71,92.67,48,Yes,No,4.0
+HD100940,2025-07-05 20:30:00,2025-07-06 06:23:51,Critical,Account Access,Email,Customer Operations,Resolved,0.6,9.9,4,Yes,No,4.0
+HD100017,2025-07-07 11:30:00,2025-07-08 10:29:50,High,Data Request,Email,Applications,Resolved,0.8,23.0,8,Yes,No,3.0
+HD100608,2025-07-07 12:30:00,2025-07-08 14:17:07,High,Software Issue,Email,Infrastructure,Resolved,1.23,25.79,8,Yes,No,3.0
+HD100344,2025-07-07 13:30:00,2025-07-07 16:57:53,High,Account Access,Email,Applications,Resolved,0.51,3.46,8,No,No,5.0
+HD101000,2025-07-07 15:30:00,2025-07-07 19:48:34,High,Account Access,Web Portal,Infrastructure,Resolved,0.45,4.31,8,No,No,4.0
+HD100717,2025-07-08 11:15:00,2025-07-08 17:35:59,Medium,Network,Web Portal,Customer Operations,Resolved,5.08,6.35,24,No,No,4.0
+HD100803,2025-07-08 16:45:00,2025-07-08 19:53:00,Critical,Software Issue,Email,Infrastructure,Resolved,0.26,3.13,4,No,No,5.0
+HD100549,2025-07-08 18:15:00,2025-07-11 02:41:17,Medium,Account Access,Phone,Infrastructure,Resolved,3.9,56.44,24,Yes,No,3.0
+HD100701,2025-07-09 14:00:00,2025-07-10 14:17:51,Medium,Data Request,Live Chat,Customer Operations,Resolved,1.6,24.3,24,Yes,No,4.0
+HD100366,2025-07-09 18:30:00,2025-07-11 02:40:48,Medium,Software Issue,Email,Customer Operations,Resolved,3.36,32.18,24,Yes,No,3.0
+HD100893,2025-07-10 09:15:00,2025-07-11 02:31:00,Medium,Hardware,Web Portal,Applications,Resolved,2.97,17.27,24,No,No,4.0
+HD100679,2025-07-10 10:30:00,2025-07-10 17:02:11,Medium,Software Issue,Email,Infrastructure,Resolved,1.46,6.54,24,No,No,4.0
+HD100296,2025-07-10 12:45:00,2025-07-10 16:43:16,Critical,Data Request,Web Portal,Applications,Resolved,0.4,3.97,4,No,No,5.0
+HD100712,2025-07-10 17:45:00,2025-07-10 22:29:28,High,Network,Email,Applications,Resolved,1.03,4.74,8,No,Yes,3.0
+HD100449,2025-07-10 18:30:00,2025-07-11 20:30:58,Medium,Software Issue,Web Portal,Applications,Resolved,1.56,26.02,24,Yes,Yes,4.0
+HD100578,2025-07-11 14:45:00,2025-07-14 18:13:42,Low,Software Issue,Email,Infrastructure,Resolved,9.53,75.48,48,Yes,No,4.0
+HD100011,2025-07-12 09:15:00,2025-07-12 14:51:41,Critical,Software Issue,Email,IT Support,Resolved,0.31,5.61,4,Yes,No,3.0
+HD100997,2025-07-12 18:00:00,2025-07-15 23:10:22,Medium,Account Access,Email,Applications,Resolved,2.2,77.17,24,Yes,No,4.0
+HD100488,2025-07-13 09:45:00,2025-07-14 15:55:28,Low,Network,Email,IT Support,Resolved,7.03,30.17,48,No,No,4.0
+HD100995,2025-07-13 13:30:00,,Medium,Software Issue,Web Portal,Applications,Pending,2.75,,24,Yes,No,
+HD100507,2025-07-13 19:45:00,2025-07-14 12:00:42,Low,Hardware,Web Portal,IT Support,Resolved,10.5,16.26,48,No,No,4.0
+HD100656,2025-07-14 09:15:00,2025-07-15 02:08:57,Low,Account Access,Live Chat,IT Support,Resolved,4.55,16.9,48,No,No,5.0
+HD100351,2025-07-14 10:00:00,2025-07-14 19:32:22,Critical,Account Access,Email,Customer Operations,Resolved,0.39,9.54,4,Yes,No,4.0
+HD100747,2025-07-14 15:15:00,2025-07-15 06:14:54,High,Software Issue,Web Portal,IT Support,Resolved,2.21,15.0,8,Yes,No,3.0
+HD100606,2025-07-15 17:00:00,2025-07-16 03:59:47,High,Account Access,Email,Applications,Resolved,1.27,11.0,8,Yes,No,3.0
+HD100648,2025-07-15 17:30:00,2025-07-17 08:21:25,Low,Software Issue,Email,IT Support,Resolved,3.27,38.86,48,No,No,5.0
+HD100561,2025-07-15 20:00:00,2025-07-15 23:10:05,Medium,Network,Live Chat,Customer Operations,Resolved,2.53,3.17,24,No,No,5.0
+HD100931,2025-07-16 19:30:00,2025-07-17 18:10:55,Medium,Hardware,Phone,Customer Operations,Resolved,2.29,22.68,24,No,No,5.0
+HD100927,2025-07-17 09:30:00,2025-07-17 16:29:33,Medium,Hardware,Email,Infrastructure,Resolved,2.08,6.99,24,No,No,4.0
+HD100539,2025-07-17 13:30:00,,Critical,Account Access,Email,Applications,In Progress,0.39,,4,Yes,No,
+HD100877,2025-07-17 15:30:00,2025-07-17 22:17:50,High,Account Access,Email,Infrastructure,Resolved,0.79,6.8,8,No,Yes,3.0
+HD100289,2025-07-17 17:00:00,2025-07-17 23:35:23,High,Account Access,Live Chat,IT Support,Resolved,0.63,6.59,8,No,No,5.0
+HD100295,2025-07-18 08:00:00,2025-07-18 14:06:55,Medium,Hardware,Phone,Infrastructure,Resolved,2.81,6.12,24,No,No,5.0
+HD100305,2025-07-18 09:00:00,2025-07-19 12:49:12,Medium,Network,Email,IT Support,Resolved,3.6,27.82,24,Yes,No,4.0
+HD100789,2025-07-18 13:45:00,2025-07-20 16:51:04,Low,Software Issue,Email,Infrastructure,Resolved,0.96,51.1,48,Yes,No,3.0
+HD100917,2025-07-18 14:00:00,2025-07-18 18:28:56,High,Hardware,Phone,Infrastructure,Resolved,0.77,4.48,8,No,No,4.0
+HD100807,2025-07-18 15:00:00,2025-07-19 07:43:47,Medium,Network,Web Portal,Infrastructure,Resolved,4.16,16.73,24,No,No,4.0
+HD100057,2025-07-19 11:45:00,2025-07-21 03:59:36,Low,Network,Email,Applications,Resolved,4.16,40.24,48,No,No,5.0
+HD100229,2025-07-19 13:30:00,,Critical,Network,Web Portal,IT Support,Open,0.2,,4,Yes,No,
+HD100331,2025-07-19 15:30:00,2025-07-19 23:06:02,Medium,Data Request,Email,Infrastructure,Resolved,4.37,7.6,24,No,No,5.0
+HD100983,2025-07-19 15:30:00,2025-07-19 23:34:52,High,Hardware,Email,Customer Operations,Resolved,1.33,8.08,8,Yes,No,4.0
+HD100029,2025-07-19 17:00:00,2025-07-20 23:50:48,Medium,Network,Web Portal,Infrastructure,Resolved,1.4,30.85,24,Yes,No,5.0
+HD100879,2025-07-20 15:00:00,2025-07-20 22:23:43,Medium,Account Access,Web Portal,Infrastructure,Resolved,1.8,7.4,24,No,No,5.0
+HD100992,2025-07-20 17:45:00,2025-07-21 06:41:54,Low,Software Issue,Live Chat,Infrastructure,Resolved,1.97,12.95,48,No,Yes,4.0
+HD100762,2025-07-21 13:30:00,2025-07-23 04:13:07,Low,Software Issue,Web Portal,Customer Operations,Resolved,5.99,38.72,48,No,Yes,3.0
+HD100655,2025-07-21 14:30:00,2025-07-21 23:02:20,Medium,Software Issue,Web Portal,IT Support,Resolved,3.86,8.54,24,No,No,5.0
+HD100755,2025-07-22 09:00:00,2025-07-23 16:37:57,Low,Hardware,Live Chat,IT Support,Resolved,10.37,31.63,48,No,No,4.0
+HD100308,2025-07-22 10:00:00,2025-07-25 07:43:04,Medium,Account Access,Web Portal,IT Support,Resolved,6.69,69.72,24,Yes,No,4.0
+HD100330,2025-07-22 11:45:00,2025-07-23 19:07:39,Medium,Software Issue,Live Chat,Applications,Resolved,1.39,31.38,24,Yes,No,3.0
+HD100034,2025-07-22 15:00:00,,Medium,Software Issue,Web Portal,Applications,Open,1.57,,24,Yes,No,
+HD100132,2025-07-22 17:15:00,2025-07-23 07:55:38,Medium,Data Request,Web Portal,IT Support,Resolved,2.55,14.68,24,No,No,4.0
+HD100456,2025-07-22 18:45:00,2025-07-23 07:29:04,Medium,Billing,Email,Applications,Resolved,2.28,12.73,24,No,No,5.0
+HD100113,2025-07-22 20:00:00,2025-07-23 19:20:57,High,Network,Phone,Infrastructure,Resolved,1.77,23.35,8,Yes,No,3.0
+HD100158,2025-07-23 11:45:00,2025-07-23 20:43:54,High,Account Access,Email,Applications,Resolved,0.84,8.98,8,Yes,No,4.0
+HD100134,2025-07-24 12:00:00,2025-07-24 23:32:22,Low,Account Access,Web Portal,Applications,Resolved,9.07,11.54,48,No,No,4.0
+HD100706,2025-07-26 08:30:00,,Medium,Account Access,Email,Applications,In Progress,2.89,,24,Yes,No,
+HD100980,2025-07-26 13:00:00,2025-07-27 06:56:50,Low,Network,Live Chat,Infrastructure,Resolved,1.35,17.95,48,No,No,5.0
+HD100126,2025-07-26 13:45:00,2025-07-27 02:54:48,Medium,Account Access,Email,IT Support,Resolved,3.76,13.16,24,No,Yes,4.0
+HD100079,2025-07-26 18:00:00,2025-07-26 23:26:40,Medium,Network,Email,Applications,Resolved,1.58,5.44,24,No,No,4.0
+HD100131,2025-07-26 19:15:00,2025-07-27 06:57:40,High,Software Issue,Phone,IT Support,Resolved,0.69,11.71,8,Yes,No,2.0
+HD100116,2025-07-27 16:15:00,2025-07-28 13:02:08,Low,Network,Email,Customer Operations,Resolved,6.7,20.79,48,No,No,4.0
+HD100437,2025-07-27 19:15:00,2025-07-29 05:17:22,Medium,Software Issue,Phone,Customer Operations,Resolved,2.57,34.04,24,Yes,No,4.0
+HD100288,2025-07-28 11:00:00,2025-07-30 04:33:12,Medium,Software Issue,Email,Applications,Resolved,3.18,41.55,24,Yes,No,2.0
+HD100570,2025-07-28 13:00:00,,Low,Software Issue,Web Portal,Customer Operations,In Progress,10.51,,48,Yes,No,
+HD100922,2025-07-28 14:30:00,2025-07-29 04:04:07,Critical,Billing,Email,IT Support,Resolved,0.31,13.57,4,Yes,No,4.0
+HD100708,2025-07-28 14:45:00,2025-07-28 19:12:33,High,Network,Web Portal,Customer Operations,Resolved,1.09,4.46,8,No,No,5.0
+HD100978,2025-07-28 21:45:00,2025-07-29 14:34:43,Medium,Account Access,Email,Applications,Resolved,2.21,16.83,24,No,No,5.0
+HD100129,2025-07-29 14:30:00,2025-07-29 17:00:52,High,Network,Phone,Customer Operations,Resolved,0.6,2.51,8,No,No,5.0
+HD100535,2025-07-30 13:00:00,2025-08-02 05:05:49,Low,Network,Web Portal,Customer Operations,Resolved,6.85,64.1,48,Yes,No,2.0
+HD100930,2025-07-30 13:30:00,2025-07-31 03:36:09,Medium,Data Request,Email,IT Support,Resolved,1.07,14.1,24,No,No,5.0
+HD100228,2025-07-31 09:15:00,2025-07-31 12:27:06,Critical,Account Access,Email,IT Support,Resolved,0.34,3.2,4,No,No,5.0
+HD100597,2025-07-31 10:15:00,2025-07-31 18:05:05,High,Billing,Web Portal,Customer Operations,Resolved,0.56,7.83,8,No,No,5.0
+HD100677,2025-07-31 13:15:00,2025-08-01 04:42:26,Medium,Software Issue,Email,IT Support,Resolved,1.22,15.46,24,No,No,4.0
+HD100266,2025-08-01 08:30:00,2025-08-01 22:15:36,High,Software Issue,Web Portal,IT Support,Resolved,0.51,13.76,8,Yes,No,3.0
+HD100424,2025-08-01 14:15:00,2025-08-01 18:35:59,High,Software Issue,Email,IT Support,Resolved,1.08,4.35,8,No,No,5.0
+HD100242,2025-08-02 09:00:00,2025-08-03 00:31:01,Critical,Hardware,Phone,IT Support,Resolved,0.62,15.52,4,Yes,No,4.0
+HD100260,2025-08-03 13:15:00,2025-08-04 23:46:05,Medium,Account Access,Email,IT Support,Resolved,2.74,34.52,24,Yes,No,5.0
+HD100966,2025-08-03 15:45:00,2025-08-03 19:09:50,Medium,Account Access,Email,IT Support,Resolved,2.25,3.41,24,No,No,4.0
+HD100985,2025-08-03 15:45:00,2025-08-03 19:51:58,Critical,Software Issue,Email,Infrastructure,Resolved,0.48,4.12,4,Yes,No,4.0
+HD100786,2025-08-03 19:30:00,2025-08-04 14:39:34,Medium,Data Request,Live Chat,Infrastructure,Resolved,5.32,19.16,24,No,No,5.0
+HD100981,2025-08-04 13:15:00,2025-08-05 18:25:19,Medium,Account Access,Live Chat,Applications,Resolved,2.25,29.17,24,Yes,No,4.0
+HD100698,2025-08-04 15:15:00,2025-08-04 19:44:21,Critical,Account Access,Web Portal,Customer Operations,Resolved,0.43,4.49,4,Yes,No,3.0
+HD100270,2025-08-04 15:45:00,2025-08-06 01:15:21,Low,Account Access,Phone,Applications,Resolved,5.42,33.51,48,No,No,5.0
+HD100548,2025-08-04 17:45:00,2025-08-05 00:18:39,High,Data Request,Email,Infrastructure,Resolved,0.91,6.56,8,No,No,5.0
+HD100915,2025-08-05 09:45:00,2025-08-05 20:39:40,Medium,Software Issue,Email,IT Support,Resolved,8.73,10.91,24,No,No,4.0
+HD100520,2025-08-05 13:45:00,2025-08-05 19:20:24,High,Network,Email,Applications,Resolved,0.52,5.59,8,No,No,4.0
+HD100688,2025-08-05 21:45:00,2025-08-06 07:24:48,Medium,Data Request,Web Portal,IT Support,Resolved,3.24,9.66,24,No,Yes,3.0
+HD100468,2025-08-06 10:15:00,2025-08-07 07:16:59,Medium,Software Issue,Web Portal,IT Support,Resolved,4.7,21.03,24,No,No,4.0
+HD100455,2025-08-06 19:45:00,2025-08-07 13:02:21,Medium,Data Request,Web Portal,Customer Operations,Resolved,1.28,17.29,24,No,No,5.0
+HD100394,2025-08-07 09:00:00,2025-08-07 18:07:52,Critical,Account Access,Web Portal,Applications,Resolved,0.3,9.13,4,Yes,No,4.0
+HD100720,2025-08-07 09:15:00,2025-08-07 22:42:47,Medium,Hardware,Email,IT Support,Resolved,4.19,13.46,24,No,No,5.0
+HD100665,2025-08-07 10:30:00,2025-08-08 19:13:12,Medium,Software Issue,Web Portal,IT Support,Resolved,1.94,32.72,24,Yes,Yes,3.0
+HD100531,2025-08-07 14:15:00,2025-08-08 13:22:22,Medium,Account Access,Phone,Applications,Resolved,1.66,23.12,24,No,Yes,2.0
+HD100967,2025-08-08 13:45:00,2025-08-09 03:38:07,Medium,Hardware,Web Portal,Infrastructure,Resolved,4.71,13.89,24,No,No,4.0
+HD100494,2025-08-09 10:30:00,2025-08-10 13:02:02,Low,Network,Email,IT Support,Resolved,2.83,26.53,48,No,No,4.0
+HD100625,2025-08-09 13:45:00,2025-08-10 06:58:04,Medium,Network,Email,IT Support,Resolved,3.23,17.22,24,No,No,4.0
+HD100137,2025-08-09 15:30:00,2025-08-10 12:02:28,Medium,Billing,Web Portal,IT Support,Resolved,2.61,20.54,24,No,No,4.0
+HD100850,2025-08-10 09:00:00,2025-08-10 22:50:06,Medium,Software Issue,Phone,Infrastructure,Resolved,4.41,13.84,24,No,No,5.0
+HD100193,2025-08-10 11:30:00,2025-08-11 04:24:24,Medium,Hardware,Web Portal,IT Support,Resolved,4.1,16.91,24,No,No,5.0
+HD100490,2025-08-10 17:30:00,2025-08-11 04:05:05,Medium,Hardware,Web Portal,Infrastructure,Resolved,2.36,10.58,24,No,No,4.0
+HD100269,2025-08-12 09:00:00,2025-08-13 01:24:55,Medium,Data Request,Phone,Customer Operations,Resolved,2.53,16.42,24,No,No,4.0
+HD100956,2025-08-12 09:45:00,2025-08-13 03:07:03,Medium,Hardware,Email,Infrastructure,Resolved,1.41,17.37,24,No,No,5.0
+HD100767,2025-08-12 10:30:00,2025-08-12 23:13:02,Medium,Hardware,Web Portal,Applications,Resolved,2.25,12.72,24,No,No,5.0
+HD100896,2025-08-12 10:45:00,2025-08-12 15:18:25,High,Network,Web Portal,Infrastructure,Resolved,0.9,4.56,8,No,No,4.0
+HD100601,2025-08-13 08:15:00,2025-08-13 23:17:29,Medium,Software Issue,Web Portal,Applications,Resolved,4.45,15.04,24,No,Yes,4.0
+HD100323,2025-08-13 11:45:00,2025-08-14 22:26:50,Medium,Network,Web Portal,Customer Operations,Resolved,2.8,34.7,24,Yes,No,3.0
+HD100900,2025-08-13 12:45:00,2025-08-14 02:44:21,Medium,Account Access,Phone,IT Support,Resolved,1.48,13.99,24,No,No,3.0
+HD100702,2025-08-13 14:00:00,2025-08-14 03:25:34,Medium,Software Issue,Web Portal,IT Support,Resolved,2.06,13.43,24,No,No,5.0
+HD100672,2025-08-13 16:00:00,2025-08-15 17:59:15,Medium,Network,Email,Customer Operations,Resolved,5.87,49.99,24,Yes,Yes,4.0
+HD100953,2025-08-13 18:30:00,2025-08-14 06:14:44,High,Data Request,Email,Applications,Resolved,0.57,11.75,8,Yes,No,4.0
+HD100987,2025-08-14 21:15:00,2025-08-14 21:55:58,Critical,Software Issue,Web Portal,IT Support,Resolved,0.15,0.68,4,No,Yes,4.0
+HD100343,2025-08-15 14:00:00,2025-08-16 07:16:39,Medium,Account Access,Web Portal,Customer Operations,Resolved,1.87,17.28,24,No,No,4.0
+HD100675,2025-08-15 14:30:00,2025-08-15 22:54:21,Medium,Billing,Phone,Applications,Resolved,6.72,8.41,24,No,No,5.0
+HD100825,2025-08-16 12:30:00,2025-08-18 15:35:57,Low,Network,Web Portal,Applications,Resolved,5.72,51.1,48,Yes,No,5.0
+HD100240,2025-08-17 13:00:00,2025-08-18 00:21:25,Medium,Software Issue,Web Portal,Applications,Resolved,1.2,11.36,24,No,No,5.0
+HD100996,2025-08-17 15:15:00,2025-08-19 19:48:34,Medium,Account Access,Email,Applications,Resolved,2.52,52.56,24,Yes,No,4.0
+HD100880,2025-08-18 13:00:00,2025-08-19 02:01:37,Critical,Software Issue,Web Portal,IT Support,Resolved,0.48,13.03,4,Yes,No,4.0
+HD100245,2025-08-18 14:30:00,2025-08-19 05:40:44,Medium,Account Access,Phone,Applications,Resolved,3.15,15.18,24,No,Yes,5.0
+HD100599,2025-08-18 18:15:00,2025-08-21 15:35:03,Low,Data Request,Email,Applications,Resolved,6.06,69.33,48,Yes,No,3.0
+HD100085,2025-08-18 19:15:00,2025-08-20 02:23:29,Medium,Network,Web Portal,Customer Operations,Resolved,7.33,31.14,24,Yes,No,4.0
+HD100040,2025-08-19 17:00:00,2025-08-20 07:32:41,Medium,Network,Phone,Infrastructure,Resolved,5.27,14.54,24,No,Yes,4.0
+HD100192,2025-08-19 18:30:00,,Medium,Account Access,Phone,Infrastructure,Open,7.37,,24,Yes,No,
+HD100341,2025-08-20 08:30:00,2025-08-20 19:29:22,High,Software Issue,Email,IT Support,Resolved,1.08,10.99,8,Yes,No,4.0
+HD100658,2025-08-20 08:45:00,2025-08-21 05:30:10,Medium,Software Issue,Email,Infrastructure,Resolved,1.09,20.75,24,No,No,5.0
+HD100475,2025-08-20 12:15:00,2025-08-21 11:16:59,Medium,Hardware,Web Portal,Infrastructure,Resolved,6.36,23.03,24,No,Yes,4.0
+HD100743,2025-08-20 12:45:00,2025-08-21 04:42:58,High,Billing,Phone,Infrastructure,Resolved,0.59,15.97,8,Yes,No,3.0
+HD100958,2025-08-20 13:30:00,2025-08-20 16:50:58,Critical,Data Request,Email,IT Support,Resolved,0.75,3.35,4,No,No,4.0
+HD100458,2025-08-20 14:00:00,2025-08-21 08:52:14,High,Data Request,Web Portal,Infrastructure,Resolved,0.69,18.87,8,Yes,Yes,3.0
+HD100130,2025-08-20 17:45:00,2025-08-21 02:51:20,Critical,Data Request,Live Chat,Customer Operations,Resolved,0.42,9.11,4,Yes,No,4.0
+HD100673,2025-08-21 11:30:00,2025-08-21 18:30:46,Medium,Software Issue,Email,Applications,Resolved,3.15,7.01,24,No,No,4.0
+HD100782,2025-08-21 13:00:00,2025-08-21 18:04:24,High,Billing,Live Chat,Customer Operations,Resolved,0.51,5.07,8,No,No,4.0
+HD100920,2025-08-21 20:30:00,,Medium,Software Issue,Web Portal,IT Support,Pending,2.25,,24,Yes,No,
+HD100099,2025-08-21 21:00:00,2025-08-22 04:39:51,High,Software Issue,Phone,Customer Operations,Resolved,0.22,7.66,8,No,No,4.0
+HD100616,2025-08-22 09:15:00,2025-08-22 13:49:49,Medium,Network,Email,IT Support,Resolved,2.76,4.58,24,No,No,5.0
+HD100569,2025-08-23 08:45:00,2025-08-23 18:44:56,Medium,Billing,Web Portal,IT Support,Resolved,1.68,10.0,24,No,No,5.0
+HD100600,2025-08-23 10:30:00,2025-08-25 18:51:09,Low,Software Issue,Web Portal,Applications,Resolved,4.59,56.35,48,Yes,No,2.0
+HD100026,2025-08-24 12:30:00,2025-08-27 05:28:41,Medium,Account Access,Live Chat,Infrastructure,Resolved,1.42,64.98,24,Yes,No,4.0
+HD100934,2025-08-25 10:30:00,2025-08-29 19:03:44,Low,Account Access,Email,IT Support,Resolved,2.59,104.56,48,Yes,No,4.0
+HD100984,2025-08-25 10:30:00,,Medium,Software Issue,Email,IT Support,Pending,4.32,,24,Yes,No,
+HD100244,2025-08-26 08:30:00,2025-08-26 19:42:06,High,Software Issue,Web Portal,IT Support,Resolved,0.74,11.2,8,Yes,No,4.0
+HD100502,2025-08-26 13:30:00,2025-08-27 07:54:38,Medium,Hardware,Web Portal,Applications,Resolved,4.93,18.41,24,No,No,4.0
+HD100824,2025-08-26 17:00:00,2025-08-27 02:47:44,Low,Account Access,Phone,IT Support,Resolved,2.17,9.8,48,No,No,4.0
+HD100771,2025-08-26 20:15:00,2025-08-27 03:41:44,High,Data Request,Web Portal,Infrastructure,Resolved,0.65,7.45,8,No,No,4.0
+HD100986,2025-08-27 09:15:00,2025-08-27 11:01:20,High,Account Access,Email,Applications,Resolved,0.99,1.77,8,No,No,4.0
+HD100652,2025-08-27 18:00:00,,Medium,Software Issue,Phone,Applications,In Progress,2.73,,24,Yes,No,
+HD100003,2025-08-27 19:45:00,2025-08-28 15:57:45,Low,Software Issue,Live Chat,Infrastructure,Resolved,4.26,20.21,48,No,No,5.0
+HD100123,2025-08-27 21:15:00,2025-08-27 23:14:47,High,Software Issue,Live Chat,Applications,Resolved,0.44,2.0,8,No,No,5.0
+HD100842,2025-08-28 17:15:00,2025-08-30 20:41:21,Medium,Network,Web Portal,IT Support,Resolved,2.12,51.44,24,Yes,No,3.0
+HD100730,2025-08-29 09:30:00,2025-09-02 05:09:24,Low,Network,Web Portal,IT Support,Resolved,9.39,91.66,48,Yes,No,3.0
+HD100316,2025-08-29 18:45:00,2025-08-30 04:58:28,High,Account Access,Web Portal,Applications,Resolved,0.75,10.22,8,Yes,Yes,3.0
+HD100372,2025-08-30 08:00:00,2025-09-01 18:18:34,Medium,Account Access,Email,Customer Operations,Resolved,1.72,58.31,24,Yes,No,3.0
+HD100446,2025-08-30 11:30:00,2025-08-31 01:52:23,Medium,Software Issue,Web Portal,IT Support,Resolved,0.92,14.37,24,No,No,5.0
+HD100156,2025-08-30 12:45:00,2025-08-30 23:59:00,Low,Software Issue,Email,IT Support,Resolved,6.54,11.23,48,No,No,4.0
+HD100255,2025-08-30 16:00:00,2025-08-31 04:46:23,Low,Account Access,Live Chat,Infrastructure,Resolved,5.56,12.77,48,No,Yes,4.0
+HD100108,2025-08-31 09:15:00,2025-09-03 18:09:23,Low,Network,Phone,IT Support,Resolved,9.09,80.91,48,Yes,No,4.0
+HD100237,2025-08-31 10:15:00,2025-09-01 05:23:10,High,Data Request,Web Portal,IT Support,Resolved,0.73,19.14,8,Yes,Yes,2.0
+HD100822,2025-08-31 13:00:00,2025-09-01 02:53:17,Medium,Network,Email,Customer Operations,Resolved,0.9,13.89,24,No,No,5.0
+HD100479,2025-08-31 14:15:00,2025-09-01 05:36:29,Medium,Data Request,Phone,Applications,Resolved,1.27,15.36,24,No,No,4.0
+HD100819,2025-08-31 16:30:00,,Medium,Network,Web Portal,Applications,Open,2.13,,24,Yes,No,
+HD100162,2025-08-31 18:45:00,2025-09-01 09:39:02,High,Data Request,Email,Customer Operations,Resolved,1.22,14.9,8,Yes,No,3.0
+HD100311,2025-09-01 08:30:00,2025-09-02 08:58:14,Low,Data Request,Web Portal,Applications,Resolved,4.14,24.47,48,No,No,5.0
+HD100122,2025-09-01 14:45:00,2025-09-01 22:39:12,Critical,Software Issue,Phone,IT Support,Resolved,0.18,7.9,4,Yes,No,4.0
+HD100736,2025-09-02 09:00:00,2025-09-03 01:23:46,Medium,Data Request,Phone,Customer Operations,Resolved,1.38,16.4,24,No,No,4.0
+HD100080,2025-09-02 12:15:00,2025-09-02 14:09:22,Critical,Software Issue,Web Portal,Infrastructure,Resolved,0.12,1.91,4,No,No,5.0
+HD100641,2025-09-02 12:30:00,2025-09-07 03:35:58,Medium,Software Issue,Email,Applications,Resolved,1.84,111.1,24,Yes,No,4.0
+HD100283,2025-09-02 13:45:00,2025-09-03 23:11:56,Medium,Software Issue,Web Portal,Customer Operations,Resolved,2.23,33.45,24,Yes,No,4.0
+HD100859,2025-09-02 16:15:00,2025-09-04 16:28:14,Medium,Network,Email,Applications,Resolved,1.22,48.22,24,Yes,No,3.0
+HD100312,2025-09-03 08:15:00,2025-09-03 12:49:46,High,Data Request,Phone,IT Support,Resolved,0.61,4.58,8,No,No,5.0
+HD100257,2025-09-05 12:00:00,,Low,Account Access,Email,Infrastructure,Open,4.1,,48,Yes,No,
+HD100049,2025-09-05 16:00:00,2025-09-06 20:44:46,High,Data Request,Web Portal,IT Support,Resolved,1.13,28.75,8,Yes,No,4.0
+HD100711,2025-09-05 16:15:00,2025-09-08 23:08:27,Low,Billing,Phone,Infrastructure,Resolved,3.68,78.89,48,Yes,No,3.0
+HD100416,2025-09-05 20:15:00,2025-09-07 01:23:17,High,Software Issue,Phone,Applications,Resolved,0.7,29.14,8,Yes,No,3.0
+HD100550,2025-09-06 11:30:00,2025-09-07 06:22:25,Medium,Billing,Email,Applications,Resolved,1.51,18.87,24,No,No,4.0
+HD100827,2025-09-06 12:15:00,2025-09-08 11:45:49,Medium,Software Issue,Email,Infrastructure,Resolved,2.88,47.51,24,Yes,No,3.0
+HD100191,2025-09-07 11:00:00,2025-09-07 15:35:34,High,Account Access,Email,Infrastructure,Resolved,1.07,4.59,8,No,No,4.0
+HD100060,2025-09-07 14:15:00,2025-09-08 05:25:06,Critical,Software Issue,Phone,IT Support,Resolved,0.16,15.17,4,Yes,No,4.0
+HD100813,2025-09-07 14:30:00,2025-09-10 08:14:11,Medium,Hardware,Web Portal,Infrastructure,Resolved,2.54,65.74,24,Yes,No,4.0
+HD100098,2025-09-07 15:15:00,2025-09-09 07:35:37,Medium,Software Issue,Web Portal,Infrastructure,Resolved,2.25,40.34,24,Yes,No,4.0
+HD100636,2025-09-08 11:15:00,2025-09-09 18:53:39,Medium,Account Access,Email,Infrastructure,Resolved,2.82,31.64,24,Yes,No,4.0
+HD100788,2025-09-08 12:00:00,2025-09-08 18:06:53,Medium,Account Access,Phone,Infrastructure,Resolved,0.89,6.11,24,No,Yes,4.0
+HD100075,2025-09-08 18:30:00,2025-09-09 03:10:58,Medium,Billing,Email,Customer Operations,Resolved,1.68,8.68,24,No,Yes,3.0
+HD100615,2025-09-08 21:45:00,,High,Network,Email,Infrastructure,Pending,0.46,,8,Yes,No,
+HD100587,2025-09-09 16:15:00,,Medium,Software Issue,Web Portal,Applications,Pending,4.66,,24,Yes,No,
+HD100941,2025-09-10 11:30:00,2025-09-11 15:11:29,Low,Account Access,Live Chat,Infrastructure,Resolved,4.61,27.69,48,No,No,5.0
+HD100422,2025-09-11 17:45:00,2025-09-11 22:28:16,High,Software Issue,Email,Applications,Resolved,0.82,4.72,8,No,No,4.0
+HD100666,2025-09-11 18:15:00,2025-09-13 08:33:28,Low,Software Issue,Web Portal,Infrastructure,Resolved,6.3,38.31,48,No,No,5.0
+HD100184,2025-09-12 13:00:00,2025-09-12 22:37:08,High,Account Access,Web Portal,Infrastructure,Resolved,0.86,9.62,8,Yes,No,4.0
+HD100866,2025-09-12 14:45:00,2025-09-12 23:27:13,High,Software Issue,Email,IT Support,Resolved,1.82,8.7,8,Yes,No,4.0
+HD100175,2025-09-12 15:45:00,2025-09-13 06:31:58,Medium,Network,Phone,IT Support,Resolved,3.4,14.78,24,No,No,5.0
+HD100008,2025-09-12 17:15:00,2025-09-14 06:22:12,High,Account Access,Email,Infrastructure,Resolved,1.45,37.12,8,Yes,No,5.0
+HD100875,2025-09-12 20:30:00,2025-09-14 04:24:35,High,Data Request,Web Portal,IT Support,Resolved,1.45,31.91,8,Yes,No,3.0
+HD100932,2025-09-13 15:00:00,2025-09-13 21:14:56,High,Hardware,Web Portal,IT Support,Resolved,0.64,6.25,8,No,No,5.0
+HD100086,2025-09-13 15:15:00,2025-09-13 20:51:45,High,Software Issue,Live Chat,Applications,Resolved,1.21,5.61,8,No,No,4.0
+HD100043,2025-09-13 17:15:00,2025-09-16 00:14:21,Medium,Network,Email,IT Support,Resolved,1.58,54.99,24,Yes,No,3.0
+HD100204,2025-09-13 18:00:00,2025-09-14 06:35:06,High,Network,Web Portal,Applications,Resolved,1.02,12.59,8,Yes,No,4.0
+HD100223,2025-09-14 08:45:00,2025-09-14 17:42:40,Medium,Network,Email,IT Support,Resolved,4.03,8.96,24,No,Yes,5.0
+HD100982,2025-09-14 09:00:00,2025-09-14 18:37:10,High,Hardware,Email,Applications,Resolved,0.53,9.62,8,Yes,No,3.0
+HD100110,2025-09-15 13:00:00,2025-09-16 00:12:50,High,Data Request,Web Portal,Customer Operations,Resolved,1.75,11.21,8,Yes,Yes,3.0
+HD100541,2025-09-16 09:30:00,2025-09-17 03:47:02,Medium,Data Request,Email,Customer Operations,Resolved,1.11,18.28,24,No,No,4.0
+HD100906,2025-09-16 11:45:00,2025-09-17 05:12:02,Medium,Network,Web Portal,Customer Operations,Resolved,1.13,17.45,24,No,No,4.0
+HD100892,2025-09-17 17:45:00,2025-09-19 14:03:15,Low,Network,Email,Applications,Resolved,4.96,44.3,48,No,No,5.0
+HD100015,2025-09-19 12:15:00,2025-09-20 01:14:15,Medium,Software Issue,Web Portal,IT Support,Resolved,1.54,12.99,24,No,No,4.0
+HD100774,2025-09-19 15:00:00,2025-09-19 19:26:39,Critical,Billing,Web Portal,Applications,Resolved,0.34,4.44,4,Yes,No,3.0
+HD100212,2025-09-19 15:15:00,2025-09-20 12:59:04,Medium,Network,Web Portal,IT Support,Resolved,2.57,21.73,24,No,No,4.0
+HD100430,2025-09-19 16:15:00,2025-09-21 15:32:36,Medium,Billing,Email,Infrastructure,Resolved,1.57,47.29,24,Yes,No,3.0
+HD100177,2025-09-19 19:30:00,2025-09-20 06:09:03,Medium,Billing,Web Portal,IT Support,Resolved,4.57,10.65,24,No,No,3.0
+HD100395,2025-09-20 16:15:00,2025-09-21 00:43:01,Medium,Network,Web Portal,Applications,Resolved,6.28,8.47,24,No,No,5.0
+HD100236,2025-09-20 16:30:00,2025-09-21 09:50:46,Low,Account Access,Email,Infrastructure,Resolved,4.88,17.35,48,No,Yes,3.0
+HD100225,2025-09-21 09:30:00,2025-09-23 11:13:24,Low,Account Access,Email,Applications,Resolved,3.42,49.72,48,Yes,No,4.0
+HD100697,2025-09-21 10:15:00,2025-09-22 08:35:43,Low,Software Issue,Web Portal,IT Support,Resolved,3.84,22.35,48,No,No,4.0
+HD100727,2025-09-21 13:00:00,2025-09-22 08:42:01,Low,Data Request,Phone,Infrastructure,Resolved,2.61,19.7,48,No,No,4.0
+HD100793,2025-09-21 14:15:00,2025-09-22 13:56:48,Medium,Account Access,Email,IT Support,Resolved,3.54,23.7,24,No,No,3.0
+HD100174,2025-09-21 16:15:00,2025-09-21 22:51:53,High,Data Request,Email,IT Support,Resolved,0.41,6.61,8,No,No,5.0
+HD100461,2025-09-22 14:15:00,2025-09-23 22:19:14,Low,Hardware,Web Portal,Infrastructure,Resolved,11.19,32.07,48,No,No,5.0
+HD100676,2025-09-22 16:15:00,2025-09-23 00:49:21,Medium,Billing,Email,Customer Operations,Resolved,2.99,8.57,24,No,No,5.0
+HD100681,2025-09-22 16:30:00,2025-09-24 15:09:22,Low,Network,Live Chat,Customer Operations,Resolved,4.01,46.66,48,No,No,4.0
+HD100318,2025-09-23 14:15:00,2025-09-23 23:08:31,Medium,Account Access,Phone,Customer Operations,Resolved,2.6,8.89,24,No,No,4.0
+HD100713,2025-09-23 14:45:00,2025-09-23 22:10:26,High,Data Request,Web Portal,Customer Operations,Resolved,0.79,7.42,8,No,Yes,4.0
+HD100737,2025-09-24 10:15:00,2025-09-24 15:26:35,High,Software Issue,Phone,Infrastructure,Resolved,0.64,5.19,8,No,No,4.0
+HD100731,2025-09-24 10:30:00,2025-09-24 18:50:08,Critical,Data Request,Email,IT Support,Resolved,0.37,8.34,4,Yes,Yes,4.0
+HD100317,2025-09-24 18:30:00,2025-09-24 20:20:10,High,Network,Live Chat,IT Support,Resolved,1.12,1.84,8,No,Yes,3.0
+HD100760,2025-09-24 21:30:00,2025-09-25 06:22:01,Medium,Account Access,Live Chat,IT Support,Resolved,2.16,8.87,24,No,Yes,4.0
+HD100886,2025-09-26 08:15:00,2025-09-26 23:36:50,High,Account Access,Live Chat,IT Support,Resolved,1.13,15.36,8,Yes,No,3.0
+HD100013,2025-09-26 09:00:00,2025-09-26 13:21:12,High,Network,Live Chat,IT Support,Resolved,0.41,4.35,8,No,No,5.0
+HD100377,2025-09-26 12:30:00,2025-09-27 03:47:30,Low,Account Access,Phone,IT Support,Resolved,12.23,15.29,48,No,No,4.0
+HD100662,2025-09-26 15:15:00,,Medium,Data Request,Live Chat,IT Support,Open,3.25,,24,Yes,No,
+HD100215,2025-09-26 17:30:00,2025-10-01 11:37:14,Low,Account Access,Web Portal,Applications,Resolved,6.91,114.12,48,Yes,No,5.0
+HD100557,2025-09-26 19:30:00,2025-09-27 12:35:19,Critical,Hardware,Phone,IT Support,Resolved,0.3,17.09,4,Yes,No,3.0
+HD100631,2025-09-26 21:15:00,2025-09-27 02:09:31,High,Account Access,Email,Applications,Resolved,0.4,4.91,8,No,No,5.0
+HD100739,2025-09-27 10:30:00,2025-09-28 18:27:43,Medium,Billing,Email,Customer Operations,Resolved,2.88,31.96,24,Yes,No,4.0
+HD100471,2025-09-27 11:00:00,2025-09-28 02:18:57,Medium,Software Issue,Live Chat,Infrastructure,Resolved,2.05,15.32,24,No,No,5.0
+HD100432,2025-09-27 12:45:00,,Medium,Hardware,Live Chat,Applications,In Progress,3.1,,24,Yes,No,
+HD100757,2025-09-27 16:30:00,2025-09-30 05:59:33,Low,Software Issue,Web Portal,IT Support,Resolved,4.35,61.49,48,Yes,No,3.0
+HD100603,2025-09-27 17:00:00,2025-09-28 11:56:08,Medium,Hardware,Live Chat,Customer Operations,Resolved,2.67,18.94,24,No,No,5.0
+HD100805,2025-09-27 17:00:00,2025-09-28 00:37:08,High,Account Access,Phone,Applications,Resolved,0.74,7.62,8,No,No,5.0
+HD100062,2025-09-29 11:15:00,2025-09-29 15:49:15,High,Hardware,Phone,IT Support,Resolved,1.42,4.57,8,No,No,4.0
+HD100059,2025-09-29 15:15:00,2025-09-29 23:47:30,High,Software Issue,Web Portal,Infrastructure,Resolved,1.73,8.54,8,Yes,No,4.0
+HD100878,2025-09-29 18:00:00,2025-09-30 03:22:23,Medium,Data Request,Phone,IT Support,Resolved,3.41,9.37,24,No,No,4.0
+HD100378,2025-09-30 11:30:00,2025-10-01 00:14:55,Medium,Data Request,Email,Infrastructure,Resolved,2.13,12.75,24,No,No,4.0
+HD100391,2025-09-30 12:15:00,2025-10-01 22:53:37,Medium,Account Access,Email,Applications,Resolved,1.47,34.64,24,Yes,No,3.0
+HD100512,2025-09-30 15:30:00,2025-10-01 11:02:23,Medium,Network,Web Portal,Applications,Resolved,1.54,19.54,24,No,Yes,3.0
+HD100463,2025-10-01 10:45:00,2025-10-01 22:44:41,High,Account Access,Email,IT Support,Resolved,1.65,11.99,8,Yes,No,3.0
+HD100360,2025-10-01 14:30:00,2025-10-01 22:38:38,High,Network,Phone,Infrastructure,Resolved,0.77,8.14,8,Yes,No,4.0
+HD100895,2025-10-01 17:30:00,2025-10-02 15:50:08,Low,Data Request,Phone,IT Support,Resolved,6.67,22.34,48,No,No,5.0
+HD100493,2025-10-02 17:15:00,2025-10-03 06:59:50,Critical,Billing,Live Chat,IT Support,Resolved,0.39,13.75,4,Yes,No,4.0
+HD100234,2025-10-04 12:00:00,2025-10-06 22:06:20,Low,Account Access,Phone,Applications,Resolved,9.89,58.11,48,Yes,No,4.0
+HD100247,2025-10-04 12:45:00,2025-10-05 12:06:20,High,Software Issue,Live Chat,Applications,Resolved,1.1,23.36,8,Yes,No,5.0
+HD100042,2025-10-04 14:15:00,2025-10-05 23:00:37,Low,Data Request,Phone,IT Support,Resolved,6.46,32.76,48,No,No,5.0
+HD100014,2025-10-05 11:30:00,2025-10-07 00:32:55,Medium,Network,Email,Infrastructure,Resolved,3.8,37.05,24,Yes,No,3.0
+HD100051,2025-10-05 13:45:00,2025-10-07 09:19:36,Low,Data Request,Live Chat,IT Support,Resolved,7.29,43.58,48,No,No,4.0
+HD100714,2025-10-06 12:00:00,,High,Network,Live Chat,Infrastructure,Pending,0.72,,8,Yes,No,
+HD100742,2025-10-06 12:15:00,2025-10-07 22:55:37,Low,Account Access,Email,Infrastructure,Resolved,4.98,34.68,48,No,No,5.0
+HD100207,2025-10-06 17:45:00,2025-10-07 02:15:25,Medium,Account Access,Email,IT Support,Resolved,2.39,8.51,24,No,No,4.0
+HD100657,2025-10-07 09:30:00,2025-10-08 09:03:52,Medium,Account Access,Live Chat,Customer Operations,Resolved,3.17,23.56,24,No,Yes,4.0
+HD100128,2025-10-07 09:45:00,,Medium,Account Access,Web Portal,IT Support,In Progress,1.28,,24,Yes,No,
+HD100489,2025-10-07 12:15:00,2025-10-08 01:04:36,High,Software Issue,Email,Applications,Resolved,1.7,12.83,8,Yes,No,4.0
+HD100423,2025-10-07 15:30:00,2025-10-08 13:07:07,Medium,Network,Web Portal,Infrastructure,Resolved,1.06,21.62,24,No,Yes,5.0
+HD100089,2025-10-08 10:00:00,2025-10-08 14:06:26,Medium,Hardware,Email,Customer Operations,Resolved,3.29,4.11,24,No,No,5.0
+HD100320,2025-10-08 11:00:00,2025-10-10 14:58:53,Low,Software Issue,Web Portal,IT Support,Resolved,6.02,51.98,48,Yes,No,4.0
+HD100864,2025-10-09 08:30:00,2025-10-09 10:43:02,High,Software Issue,Phone,Infrastructure,Resolved,1.77,2.22,8,No,No,5.0
+HD100370,2025-10-09 10:00:00,2025-10-10 17:34:28,Medium,Hardware,Web Portal,IT Support,Resolved,4.48,31.57,24,Yes,No,3.0
+HD100645,2025-10-09 13:45:00,2025-10-10 02:15:51,Medium,Account Access,Email,Infrastructure,Resolved,0.91,12.51,24,No,No,5.0
+HD100911,2025-10-09 17:00:00,2025-10-10 11:21:05,Medium,Hardware,Email,Customer Operations,Resolved,2.19,18.35,24,No,Yes,4.0
+HD100173,2025-10-09 21:15:00,2025-10-10 12:02:41,Medium,Network,Live Chat,Customer Operations,Resolved,1.94,14.79,24,No,Yes,4.0
+HD100734,2025-10-10 15:45:00,2025-10-11 04:33:09,Medium,Hardware,Email,Customer Operations,Resolved,1.22,12.8,24,No,No,5.0
+HD100002,2025-10-10 18:30:00,2025-10-11 19:07:58,Medium,Hardware,Web Portal,Infrastructure,Resolved,2.61,24.63,24,Yes,No,3.0
+HD100815,2025-10-11 08:15:00,2025-10-11 12:49:22,Critical,Software Issue,Web Portal,Applications,Resolved,0.31,4.57,4,Yes,No,3.0
+HD100402,2025-10-11 11:45:00,2025-10-12 07:25:56,Low,Billing,Phone,IT Support,Resolved,3.97,19.68,48,No,No,5.0
+HD100836,2025-10-11 18:30:00,2025-10-12 07:47:53,Medium,Software Issue,Phone,IT Support,Resolved,4.78,13.3,24,No,No,5.0
+HD100602,2025-10-12 12:30:00,2025-10-13 17:55:09,Medium,Account Access,Live Chat,IT Support,Resolved,1.61,29.42,24,Yes,No,2.0
+HD100210,2025-10-12 13:00:00,2025-10-12 17:12:24,High,Account Access,Email,IT Support,Resolved,1.36,4.21,8,No,No,4.0
+HD100050,2025-10-12 13:30:00,,Medium,Software Issue,Phone,Customer Operations,In Progress,1.8,,24,Yes,No,
+HD100112,2025-10-12 15:45:00,2025-10-13 09:10:05,Medium,Software Issue,Phone,Infrastructure,Resolved,2.13,17.42,24,No,No,4.0
+HD100766,2025-10-12 17:15:00,2025-10-13 18:44:18,Low,Billing,Email,Applications,Resolved,1.98,25.49,48,No,Yes,4.0
+HD100598,2025-10-12 17:30:00,2025-10-14 01:53:25,Medium,Data Request,Email,Applications,Resolved,2.43,32.39,24,Yes,No,4.0
+HD100107,2025-10-12 18:45:00,2025-10-13 14:13:24,Medium,Software Issue,Phone,IT Support,Resolved,9.35,19.47,24,No,No,5.0
+HD100025,2025-10-13 09:15:00,2025-10-14 08:06:58,Medium,Software Issue,Phone,Infrastructure,Resolved,2.33,22.87,24,No,No,5.0
+HD100278,2025-10-13 10:00:00,2025-10-14 11:37:32,High,Hardware,Live Chat,Infrastructure,Resolved,1.01,25.63,8,Yes,No,3.0
+HD100690,2025-10-13 15:00:00,2025-10-13 23:53:18,Medium,Software Issue,Phone,Customer Operations,Resolved,3.64,8.89,24,No,No,5.0
+HD100806,2025-10-13 19:45:00,2025-10-14 12:41:57,High,Account Access,Phone,Infrastructure,Resolved,0.55,16.95,8,Yes,No,3.0
+HD100725,2025-10-14 10:00:00,2025-10-15 03:18:52,High,Billing,Email,Infrastructure,Resolved,1.19,17.31,8,Yes,No,3.0
+HD100016,2025-10-14 10:15:00,2025-10-14 22:04:11,Medium,Network,Web Portal,IT Support,Resolved,1.91,11.82,24,No,No,5.0
+HD100955,2025-10-14 12:30:00,2025-10-15 01:10:13,Medium,Account Access,Email,Applications,Resolved,3.57,12.67,24,No,No,5.0
+HD100160,2025-10-14 12:45:00,,Critical,Software Issue,Email,IT Support,In Progress,0.68,,4,Yes,No,
+HD100918,2025-10-14 14:45:00,,Low,Hardware,Phone,Infrastructure,Open,6.05,,48,Yes,No,
+HD100476,2025-10-14 15:00:00,,Critical,Software Issue,Web Portal,IT Support,In Progress,0.2,,4,Yes,No,
+HD100613,2025-10-14 15:30:00,2025-10-14 21:18:45,Medium,Network,Phone,IT Support,Resolved,4.65,5.81,24,No,Yes,4.0
+HD100990,2025-10-15 13:15:00,,Medium,Data Request,Email,Applications,In Progress,4.96,,24,Yes,No,
+HD100249,2025-10-15 17:00:00,2025-10-16 08:04:02,Medium,Billing,Email,IT Support,Resolved,1.46,15.07,24,No,No,4.0
+HD100106,2025-10-15 17:15:00,2025-10-16 10:16:57,Medium,Network,Email,Applications,Resolved,1.26,17.03,24,No,No,4.0
+HD100213,2025-10-15 17:15:00,2025-10-17 00:50:27,Low,Billing,Web Portal,Customer Operations,Resolved,9.57,31.59,48,No,No,4.0
+HD100639,2025-10-17 09:00:00,2025-10-20 04:39:17,Low,Billing,Email,IT Support,Resolved,8.37,67.65,48,Yes,No,4.0
+HD100559,2025-10-17 14:00:00,2025-10-18 07:35:02,Medium,Network,Email,Infrastructure,Resolved,2.81,17.58,24,No,No,3.0
+HD100261,2025-10-17 16:15:00,2025-10-19 01:30:15,Medium,Account Access,Live Chat,Infrastructure,Resolved,1.01,33.25,24,Yes,No,3.0
+HD100135,2025-10-18 08:30:00,2025-10-19 05:19:11,Medium,Network,Web Portal,Customer Operations,Resolved,2.11,20.82,24,No,No,5.0
+HD100745,2025-10-18 12:00:00,2025-10-19 04:22:26,Medium,Account Access,Email,Infrastructure,Resolved,2.28,16.37,24,No,Yes,5.0
+HD100071,2025-10-18 12:15:00,2025-10-19 13:50:53,Low,Account Access,Web Portal,IT Support,Resolved,5.33,25.6,48,No,No,5.0
+HD100692,2025-10-18 12:30:00,2025-10-19 05:05:01,Medium,Network,Email,IT Support,Resolved,3.61,16.58,24,No,Yes,4.0
+HD100484,2025-10-18 13:00:00,2025-10-20 03:58:12,Medium,Hardware,Email,Applications,Resolved,0.9,38.97,24,Yes,No,3.0
+HD100105,2025-10-18 20:30:00,2025-10-19 07:12:51,Medium,Network,Live Chat,Customer Operations,Resolved,5.53,10.71,24,No,No,4.0
+HD100716,2025-10-19 14:15:00,2025-10-19 17:26:08,High,Billing,Email,IT Support,Resolved,0.79,3.19,8,No,No,5.0
+HD100860,2025-10-20 10:15:00,2025-10-21 23:34:23,Medium,Account Access,Email,IT Support,Resolved,2.75,37.32,24,Yes,Yes,2.0
+HD100591,2025-10-20 11:00:00,2025-10-21 01:36:06,Medium,Billing,Email,Applications,Resolved,3.8,14.6,24,No,No,4.0
+HD100596,2025-10-20 13:15:00,2025-10-22 00:53:56,Low,Data Request,Live Chat,Infrastructure,Resolved,3.64,35.65,48,No,Yes,4.0
+HD100686,2025-10-20 17:00:00,2025-10-22 22:55:25,Medium,Account Access,Web Portal,IT Support,Resolved,2.21,53.92,24,Yes,No,4.0
+HD100852,2025-10-20 17:00:00,2025-10-21 03:49:36,Medium,Software Issue,Phone,Customer Operations,Resolved,1.7,10.83,24,No,No,4.0
+HD100472,2025-10-21 08:30:00,2025-10-21 17:54:36,Low,Hardware,Email,IT Support,Resolved,7.53,9.41,48,No,No,5.0
+HD100654,2025-10-21 10:30:00,2025-10-21 17:29:18,Medium,Software Issue,Email,Applications,Resolved,2.32,6.99,24,No,Yes,4.0
+HD100092,2025-10-21 13:15:00,2025-10-23 04:50:26,Low,Data Request,Phone,Infrastructure,Resolved,7.37,39.59,48,No,No,5.0
+HD100551,2025-10-21 15:15:00,2025-10-22 00:37:57,Medium,Billing,Email,IT Support,Resolved,1.93,9.38,24,No,No,4.0
+HD100103,2025-10-21 18:00:00,2025-10-26 01:39:52,Low,Data Request,Web Portal,IT Support,Resolved,11.15,103.66,48,Yes,No,3.0
+HD100428,2025-10-21 18:45:00,2025-10-22 05:03:24,Medium,Billing,Email,Infrastructure,Resolved,4.46,10.31,24,No,No,5.0
+HD100291,2025-10-22 10:15:00,2025-10-23 00:10:56,Low,Software Issue,Email,IT Support,Resolved,9.72,13.93,48,No,No,4.0
+HD100837,2025-10-23 10:00:00,2025-10-24 00:34:14,Medium,Network,Email,Customer Operations,Resolved,1.91,14.57,24,No,No,4.0
+HD100227,2025-10-23 11:30:00,2025-10-25 21:57:04,Medium,Network,Web Portal,IT Support,Resolved,3.96,58.45,24,Yes,Yes,3.0
+HD100336,2025-10-23 14:00:00,2025-10-24 15:48:18,Medium,Software Issue,Email,Infrastructure,Resolved,2.25,25.81,24,Yes,No,3.0
+HD100885,2025-10-24 20:00:00,2025-10-25 10:44:42,Medium,Data Request,Live Chat,Applications,Resolved,4.0,14.75,24,No,No,5.0
+HD100166,2025-10-25 16:15:00,2025-10-25 22:49:50,High,Network,Email,Infrastructure,Resolved,0.89,6.58,8,No,Yes,5.0
+HD100741,2025-10-26 18:00:00,2025-10-27 09:10:32,High,Software Issue,Email,Infrastructure,Resolved,1.28,15.18,8,Yes,No,4.0
+HD100514,2025-10-26 20:00:00,2025-10-27 06:58:34,High,Data Request,Email,IT Support,Resolved,0.54,10.98,8,Yes,No,3.0
+HD100867,2025-10-27 10:30:00,,Medium,Hardware,Email,Customer Operations,In Progress,3.57,,24,Yes,No,
+HD100849,2025-10-27 13:30:00,2025-10-29 04:31:31,Medium,Software Issue,Email,IT Support,Resolved,1.83,39.03,24,Yes,No,5.0
+HD100149,2025-10-27 15:45:00,2025-10-28 02:04:35,Low,Billing,Web Portal,Customer Operations,Resolved,2.25,10.33,48,No,No,3.0
+HD100028,2025-10-28 21:30:00,2025-10-29 12:57:07,Medium,Billing,Phone,IT Support,Resolved,4.32,15.45,24,No,No,4.0
+HD100605,2025-10-29 10:45:00,2025-10-29 18:29:32,Critical,Data Request,Phone,Applications,Resolved,0.28,7.74,4,Yes,No,3.0
+HD100302,2025-10-29 11:15:00,2025-10-30 00:26:52,Medium,Software Issue,Phone,Infrastructure,Resolved,3.01,13.2,24,No,No,4.0
+HD100794,2025-10-29 12:30:00,2025-11-01 13:49:26,Low,Account Access,Live Chat,IT Support,Resolved,3.7,73.32,48,Yes,No,4.0
+HD100433,2025-10-29 13:00:00,2025-10-29 21:33:01,Medium,Data Request,Phone,Infrastructure,Resolved,1.56,8.55,24,No,No,4.0
+HD100524,2025-10-29 14:00:00,2025-11-01 11:19:19,Medium,Software Issue,Live Chat,Infrastructure,Resolved,2.29,69.32,24,Yes,No,3.0
+HD100038,2025-10-30 10:00:00,2025-10-30 16:43:07,Critical,Account Access,Live Chat,IT Support,Resolved,0.16,6.72,4,Yes,No,3.0
+HD100553,2025-10-30 11:45:00,2025-10-30 18:07:22,Medium,Software Issue,Email,Applications,Resolved,0.95,6.37,24,No,Yes,4.0
+HD100334,2025-10-30 15:45:00,2025-10-31 00:53:11,High,Software Issue,Web Portal,IT Support,Resolved,1.6,9.14,8,Yes,No,3.0
+HD100482,2025-10-30 17:00:00,2025-10-30 22:55:40,High,Network,Web Portal,IT Support,Resolved,0.82,5.93,8,No,No,4.0
+HD100545,2025-10-31 08:00:00,2025-10-31 21:34:01,Medium,Software Issue,Web Portal,Applications,Resolved,0.88,13.57,24,No,No,5.0
+HD100090,2025-10-31 08:15:00,2025-11-01 12:32:09,Medium,Data Request,Email,IT Support,Resolved,6.92,28.29,24,Yes,No,4.0
+HD100388,2025-10-31 10:30:00,2025-10-31 16:20:54,Critical,Data Request,Email,IT Support,Resolved,0.27,5.85,4,Yes,No,4.0
+HD100084,2025-10-31 12:00:00,2025-10-31 15:03:25,High,Billing,Email,IT Support,Resolved,1.55,3.06,8,No,No,4.0
+HD100101,2025-10-31 13:15:00,2025-11-02 16:00:30,Medium,Data Request,Email,Applications,Resolved,2.21,50.76,24,Yes,No,4.0
+HD100611,2025-11-01 10:30:00,2025-11-02 19:52:07,Low,Network,Live Chat,IT Support,Resolved,3.53,33.37,48,No,No,4.0
+HD100582,2025-11-01 19:45:00,2025-11-03 00:01:43,Low,Billing,Phone,Applications,Resolved,2.71,28.28,48,No,No,3.0
+HD100868,2025-11-02 10:45:00,2025-11-02 16:36:29,Medium,Software Issue,Email,Infrastructure,Resolved,1.38,5.86,24,No,No,5.0
+HD100589,2025-11-02 14:30:00,2025-11-03 20:47:05,Medium,Billing,Web Portal,Applications,Resolved,0.69,30.28,24,Yes,Yes,3.0
+HD100816,2025-11-02 16:00:00,2025-11-03 05:53:55,Medium,Software Issue,Email,Infrastructure,Resolved,1.77,13.9,24,No,No,3.0
+HD100019,2025-11-03 08:30:00,2025-11-04 22:04:11,Medium,Software Issue,Email,Infrastructure,Resolved,0.98,37.57,24,Yes,No,4.0
+HD100963,2025-11-03 10:30:00,2025-11-03 22:26:32,High,Network,Web Portal,Applications,Resolved,0.45,11.94,8,Yes,No,3.0
+HD100513,2025-11-03 13:00:00,2025-11-03 19:30:31,High,Data Request,Live Chat,Applications,Resolved,0.71,6.51,8,No,No,5.0
+HD100459,2025-11-03 14:45:00,2025-11-03 18:50:59,High,Account Access,Email,IT Support,Resolved,0.2,4.1,8,No,No,4.0
+HD100093,2025-11-04 11:30:00,2025-11-05 03:14:10,Medium,Billing,Phone,Applications,Resolved,2.23,15.74,24,No,No,5.0
+HD100590,2025-11-04 13:45:00,2025-11-05 11:50:53,Medium,Software Issue,Live Chat,Infrastructure,Resolved,1.36,22.1,24,No,No,5.0
+HD100775,2025-11-05 09:15:00,,Medium,Billing,Email,IT Support,In Progress,6.71,,24,Yes,No,
+HD100865,2025-11-05 13:30:00,2025-11-07 02:32:20,Medium,Data Request,Phone,Infrastructure,Resolved,2.22,37.04,24,Yes,No,5.0
+HD100361,2025-11-05 16:45:00,2025-11-06 23:09:09,Low,Software Issue,Email,Infrastructure,Resolved,6.87,30.4,48,No,No,4.0
+HD100723,2025-11-05 18:45:00,2025-11-06 11:09:57,Medium,Billing,Email,IT Support,Resolved,4.62,16.42,24,No,No,5.0
+HD100477,2025-11-06 13:30:00,2025-11-07 12:07:01,High,Billing,Web Portal,IT Support,Resolved,0.61,22.62,8,Yes,Yes,4.0
+HD100650,2025-11-06 18:30:00,2025-11-07 13:41:45,Low,Billing,Web Portal,IT Support,Resolved,2.56,19.2,48,No,No,4.0
+HD100297,2025-11-07 08:00:00,2025-11-07 17:11:21,Medium,Network,Web Portal,Customer Operations,Resolved,2.7,9.19,24,No,No,5.0
+HD100882,2025-11-07 08:00:00,,High,Data Request,Web Portal,IT Support,Open,1.02,,8,Yes,No,
+HD100856,2025-11-07 08:30:00,2025-11-08 19:47:03,Low,Software Issue,Live Chat,Customer Operations,Resolved,9.26,35.28,48,No,No,5.0
+HD100780,2025-11-07 15:15:00,,High,Data Request,Web Portal,IT Support,Open,1.28,,8,Yes,No,
+HD100560,2025-11-07 16:15:00,2025-11-07 23:50:01,Critical,Hardware,Phone,IT Support,Resolved,0.32,7.58,4,Yes,Yes,3.0
+HD100643,2025-11-08 17:45:00,2025-11-09 13:45:45,Medium,Billing,Web Portal,Infrastructure,Resolved,2.84,20.01,24,No,No,4.0
+HD100146,2025-11-08 18:30:00,2025-11-09 06:24:22,Low,Network,Email,Customer Operations,Resolved,2.1,11.91,48,No,No,4.0
+HD100835,2025-11-08 20:00:00,2025-11-09 10:54:50,Medium,Software Issue,Email,Applications,Resolved,1.79,14.91,24,No,No,5.0
+HD100232,2025-11-09 09:00:00,2025-11-09 21:50:49,Medium,Account Access,Email,Customer Operations,Resolved,1.85,12.85,24,No,No,3.0
+HD100151,2025-11-09 13:30:00,2025-11-10 19:03:48,Medium,Account Access,Email,Infrastructure,Resolved,2.01,29.56,24,Yes,No,4.0
+HD100125,2025-11-09 20:15:00,2025-11-10 12:27:28,Medium,Account Access,Live Chat,Applications,Resolved,1.36,16.21,24,No,No,5.0
+HD100610,2025-11-10 10:30:00,2025-11-11 07:39:52,Medium,Software Issue,Live Chat,Infrastructure,Resolved,3.08,21.16,24,No,Yes,3.0
+HD100037,2025-11-10 14:45:00,2025-11-12 06:31:16,Low,Network,Email,Customer Operations,Resolved,2.83,39.77,48,No,No,4.0
+HD100006,2025-11-10 17:15:00,2025-11-13 16:13:16,Low,Billing,Email,Applications,Resolved,5.42,70.97,48,Yes,No,2.0
+HD100668,2025-11-11 14:00:00,2025-11-11 16:10:36,High,Account Access,Web Portal,Customer Operations,Resolved,1.74,2.18,8,No,No,5.0
+HD100427,2025-11-12 10:15:00,2025-11-12 15:29:49,Critical,Account Access,Email,Customer Operations,Resolved,0.25,5.25,4,Yes,No,3.0
+HD100829,2025-11-12 11:30:00,2025-11-13 13:01:46,Low,Data Request,Phone,Applications,Resolved,5.73,25.53,48,No,No,4.0
+HD100504,2025-11-13 10:00:00,2025-11-14 09:57:03,Low,Network,Web Portal,Infrastructure,Resolved,5.22,23.95,48,No,No,5.0
+HD100492,2025-11-13 16:30:00,2025-11-14 04:50:58,Medium,Account Access,Live Chat,Infrastructure,Resolved,2.58,12.35,24,No,No,5.0
+HD100921,2025-11-15 16:45:00,,Low,Software Issue,Web Portal,Applications,In Progress,4.52,,48,Yes,No,
+HD100558,2025-11-16 10:15:00,,High,Data Request,Phone,IT Support,In Progress,0.4,,8,Yes,No,
+HD100396,2025-11-16 18:45:00,,Low,Data Request,Web Portal,Applications,Open,3.37,,48,Yes,No,
+HD100781,2025-11-17 12:00:00,2025-11-17 18:55:02,High,Account Access,Email,Customer Operations,Resolved,0.38,6.92,8,No,No,4.0
+HD100812,2025-11-17 19:15:00,2025-11-18 05:32:22,Low,Account Access,Phone,IT Support,Resolved,3.58,10.29,48,No,No,5.0
+HD100517,2025-11-18 15:00:00,2025-11-19 03:20:23,High,Network,Web Portal,IT Support,Resolved,0.38,12.34,8,Yes,No,3.0
+HD100904,2025-11-19 11:00:00,2025-11-20 06:53:11,Low,Hardware,Live Chat,Infrastructure,Resolved,4.9,19.89,48,No,No,4.0
+HD100375,2025-11-20 16:30:00,,Medium,Hardware,Web Portal,Infrastructure,Open,6.25,,24,Yes,No,
+HD100035,2025-11-21 08:00:00,2025-11-21 22:32:30,High,Data Request,Email,Infrastructure,Resolved,0.84,14.54,8,Yes,No,4.0
+HD100565,2025-11-21 12:45:00,2025-11-22 22:26:49,Medium,Data Request,Email,Customer Operations,Resolved,3.28,33.7,24,Yes,No,3.0
+HD100048,2025-11-22 09:45:00,2025-11-24 05:30:34,Medium,Network,Email,Customer Operations,Resolved,8.99,43.76,24,Yes,No,4.0
+HD100389,2025-11-22 10:15:00,2025-11-23 01:22:33,Medium,Software Issue,Phone,Applications,Resolved,1.47,15.13,24,No,No,4.0
+HD100362,2025-11-22 16:30:00,2025-11-23 00:41:15,Critical,Software Issue,Web Portal,IT Support,Resolved,0.32,8.19,4,Yes,No,2.0
+HD100358,2025-11-22 18:45:00,2025-11-23 06:13:08,Medium,Hardware,Email,Applications,Resolved,1.54,11.47,24,No,No,4.0
+HD100364,2025-11-23 14:45:00,,Low,Hardware,Live Chat,Customer Operations,Open,5.32,,48,Yes,No,
+HD100579,2025-11-23 15:45:00,,High,Network,Web Portal,Customer Operations,Pending,0.5,,8,Yes,No,
+HD100095,2025-11-24 08:45:00,2025-11-25 01:20:12,Low,Hardware,Email,Customer Operations,Resolved,4.15,16.59,48,No,No,5.0
+HD100740,2025-11-24 10:45:00,2025-11-25 01:30:23,Medium,Hardware,Web Portal,Applications,Resolved,1.11,14.76,24,No,No,4.0
+HD100828,2025-11-24 14:30:00,,High,Software Issue,Web Portal,IT Support,Pending,0.52,,8,Yes,No,
+HD100304,2025-11-24 15:15:00,2025-11-25 16:56:04,Medium,Data Request,Web Portal,IT Support,Resolved,3.83,25.68,24,Yes,No,4.0
+HD100179,2025-11-25 10:00:00,2025-11-27 02:00:37,High,Account Access,Web Portal,Applications,Resolved,0.86,40.01,8,Yes,No,3.0
+HD100592,2025-11-26 15:15:00,2025-11-28 04:28:05,Low,Software Issue,Web Portal,Infrastructure,Resolved,2.13,37.22,48,No,No,5.0
+HD100220,2025-11-26 20:15:00,2025-11-27 00:32:58,Medium,Software Issue,Phone,IT Support,Resolved,3.44,4.3,24,No,No,4.0
+HD100345,2025-11-27 09:30:00,2025-11-29 06:31:54,Medium,Hardware,Phone,IT Support,Resolved,5.08,45.03,24,Yes,No,3.0
+HD100067,2025-11-27 16:45:00,2025-11-28 19:11:05,Medium,Software Issue,Email,Infrastructure,Resolved,1.65,26.43,24,Yes,No,4.0
+HD100202,2025-11-28 12:45:00,2025-11-30 06:14:40,Low,Data Request,Phone,IT Support,Resolved,4.35,41.49,48,No,No,4.0
+HD100843,2025-11-28 14:30:00,2025-11-28 23:47:47,Medium,Network,Email,IT Support,Resolved,2.63,9.3,24,No,No,5.0
+HD100840,2025-11-29 12:45:00,2025-11-30 04:11:37,Critical,Software Issue,Email,IT Support,Resolved,0.31,15.44,4,Yes,No,4.0
+HD100943,2025-11-30 10:45:00,2025-12-02 09:09:09,Low,Account Access,Web Portal,IT Support,Resolved,2.36,46.4,48,No,No,4.0
+HD100153,2025-12-01 15:00:00,2025-12-02 08:04:07,Low,Software Issue,Web Portal,Applications,Resolved,5.44,17.07,48,No,No,5.0
+HD100324,2025-12-01 15:30:00,2025-12-01 19:23:34,High,Billing,Email,IT Support,Resolved,1.11,3.89,8,No,No,4.0
+HD100529,2025-12-01 16:00:00,2025-12-02 20:39:37,Low,Billing,Email,Customer Operations,Resolved,2.53,28.66,48,No,No,4.0
+HD100642,2025-12-01 17:45:00,2025-12-02 23:12:50,Medium,Account Access,Email,Infrastructure,Resolved,2.43,29.46,24,Yes,No,3.0
+HD100804,2025-12-02 11:00:00,2025-12-03 02:09:14,Medium,Account Access,Web Portal,Applications,Resolved,4.52,15.15,24,No,No,4.0
+HD100715,2025-12-02 11:30:00,,Low,Billing,Web Portal,IT Support,In Progress,4.73,,48,Yes,No,
+HD100969,2025-12-02 16:30:00,2025-12-03 07:56:02,Medium,Software Issue,Email,Infrastructure,Resolved,7.8,15.43,24,No,No,4.0
+HD100669,2025-12-02 17:15:00,2025-12-03 08:09:11,Medium,Software Issue,Live Chat,Infrastructure,Resolved,2.1,14.9,24,No,No,4.0
+HD100061,2025-12-03 09:00:00,2025-12-08 09:00:00,Low,Hardware,Live Chat,IT Support,Resolved,4.48,120.0,48,Yes,No,4.0
+HD100733,2025-12-03 10:15:00,2025-12-03 22:21:11,Medium,Hardware,Web Portal,Infrastructure,Resolved,2.44,12.1,24,No,No,4.0
+HD100530,2025-12-03 13:00:00,2025-12-03 20:14:53,Medium,Hardware,Web Portal,Infrastructure,Resolved,2.36,7.25,24,No,No,4.0
+HD100264,2025-12-04 10:45:00,2025-12-04 14:38:31,High,Hardware,Phone,Customer Operations,Resolved,1.06,3.89,8,No,No,4.0
+HD100452,2025-12-04 11:00:00,2025-12-05 12:44:23,Medium,Hardware,Live Chat,Applications,Resolved,2.76,25.74,24,Yes,No,3.0
+HD100577,2025-12-04 14:30:00,,Medium,Billing,Phone,Customer Operations,In Progress,1.66,,24,Yes,No,
+HD100586,2025-12-04 16:00:00,2025-12-05 09:54:16,Medium,Billing,Phone,Customer Operations,Resolved,4.96,17.9,24,No,No,3.0
+HD100527,2025-12-04 19:00:00,2025-12-05 16:09:51,Low,Account Access,Phone,IT Support,Resolved,2.31,21.16,48,No,No,4.0
+HD100421,2025-12-05 09:30:00,2025-12-06 00:29:12,High,Billing,Email,Applications,Resolved,1.59,14.99,8,Yes,No,4.0
+HD100438,2025-12-05 09:30:00,2025-12-05 22:00:18,Medium,Software Issue,Email,IT Support,Resolved,2.6,12.51,24,No,No,4.0
+HD100862,2025-12-05 12:30:00,2025-12-05 19:45:36,Medium,Account Access,Live Chat,IT Support,Resolved,0.8,7.26,24,No,No,4.0
+HD100024,2025-12-05 15:00:00,2025-12-06 18:27:03,High,Hardware,Live Chat,Infrastructure,Resolved,0.87,27.45,8,Yes,No,4.0
+HD100499,2025-12-05 21:00:00,2025-12-08 09:21:43,Low,Software Issue,Live Chat,IT Support,Resolved,3.67,60.36,48,Yes,No,4.0
+HD100722,2025-12-06 10:30:00,2025-12-08 01:48:22,Low,Hardware,Web Portal,IT Support,Resolved,1.87,39.31,48,No,No,4.0
+HD100693,2025-12-06 18:00:00,2025-12-07 13:33:51,Low,Account Access,Phone,Applications,Resolved,7.57,19.56,48,No,No,4.0
+HD100470,2025-12-07 10:45:00,2025-12-08 06:47:01,Medium,Data Request,Email,IT Support,Resolved,9.86,20.03,24,No,Yes,4.0
+HD100491,2025-12-07 15:00:00,2025-12-12 10:13:58,Low,Hardware,Web Portal,IT Support,Resolved,1.55,115.23,48,Yes,No,4.0
+HD100680,2025-12-08 10:30:00,2025-12-09 13:57:42,Medium,Account Access,Live Chat,Applications,Resolved,2.01,27.46,24,Yes,No,5.0
+HD100409,2025-12-08 11:30:00,2025-12-09 10:26:42,Medium,Hardware,Live Chat,IT Support,Resolved,3.41,22.95,24,No,No,5.0
+HD100754,2025-12-08 15:15:00,2025-12-09 05:51:18,High,Network,Web Portal,Infrastructure,Resolved,0.55,14.61,8,Yes,No,3.0
+HD100382,2025-12-08 15:45:00,2025-12-09 13:56:39,High,Billing,Email,Infrastructure,Resolved,0.22,22.19,8,Yes,No,5.0
+HD100348,2025-12-08 16:00:00,2025-12-09 12:01:53,Low,Hardware,Live Chat,Infrastructure,Resolved,5.11,20.03,48,No,No,4.0
+HD100764,2025-12-08 19:30:00,2025-12-09 12:12:34,Medium,Software Issue,Web Portal,Customer Operations,Resolved,2.51,16.71,24,No,No,3.0
+HD100181,2025-12-09 09:00:00,2025-12-09 21:31:12,Low,Data Request,Phone,Infrastructure,Resolved,1.53,12.52,48,No,No,4.0
+HD100286,2025-12-09 12:15:00,2025-12-09 18:41:16,High,Network,Email,IT Support,Resolved,1.09,6.44,8,No,No,5.0
+HD100319,2025-12-09 15:15:00,2025-12-10 09:40:53,Medium,Account Access,Live Chat,Applications,Resolved,2.25,18.43,24,No,No,3.0
+HD100081,2025-12-10 14:15:00,2025-12-11 17:57:02,Medium,Software Issue,Web Portal,IT Support,Resolved,1.84,27.7,24,Yes,No,4.0
+HD100936,2025-12-10 20:45:00,2025-12-11 19:51:34,Medium,Software Issue,Email,Applications,Resolved,1.53,23.11,24,No,Yes,4.0
+HD100926,2025-12-12 12:30:00,2025-12-13 00:19:41,Medium,Hardware,Web Portal,IT Support,Resolved,3.47,11.83,24,No,No,5.0
+HD100949,2025-12-12 15:45:00,,Low,Billing,Web Portal,Applications,In Progress,6.48,,48,Yes,No,
+HD100383,2025-12-12 19:45:00,2025-12-13 23:09:30,High,Data Request,Email,Infrastructure,Resolved,0.43,27.41,8,Yes,No,4.0
+HD100694,2025-12-12 20:15:00,2025-12-14 03:32:01,Low,Hardware,Live Chat,Customer Operations,Resolved,5.47,31.28,48,No,Yes,5.0
+HD100763,2025-12-13 12:30:00,2025-12-13 18:48:48,High,Account Access,Live Chat,Infrastructure,Resolved,0.51,6.31,8,No,No,5.0
+HD100965,2025-12-13 15:00:00,2025-12-13 17:45:44,High,Software Issue,Email,Infrastructure,Resolved,1.16,2.76,8,No,Yes,4.0
+HD100640,2025-12-13 15:30:00,2025-12-14 17:08:46,High,Hardware,Email,Applications,Resolved,0.24,25.65,8,Yes,No,3.0
+HD100571,2025-12-13 18:45:00,2025-12-13 23:07:57,Critical,Network,Email,IT Support,Resolved,0.77,4.38,4,Yes,Yes,3.0
+HD100776,2025-12-14 12:00:00,2025-12-15 08:28:57,Medium,Hardware,Email,IT Support,Resolved,3.6,20.48,24,No,No,4.0
+HD100671,2025-12-14 12:00:00,2025-12-16 02:04:37,Medium,Software Issue,Email,Infrastructure,Resolved,1.1,38.08,24,Yes,Yes,2.0
+HD100340,2025-12-14 14:45:00,2025-12-14 17:39:45,Critical,Hardware,Phone,IT Support,Resolved,0.53,2.91,4,No,No,5.0
+HD100293,2025-12-15 11:00:00,,Medium,Hardware,Email,Customer Operations,Pending,6.73,,24,Yes,No,
+HD100448,2025-12-15 18:30:00,2025-12-16 01:31:39,Medium,Network,Web Portal,Applications,Resolved,2.14,7.03,24,No,No,3.0
+HD100684,2025-12-16 10:30:00,2025-12-17 04:02:34,Medium,Hardware,Phone,Applications,Resolved,6.0,17.54,24,No,No,4.0
+HD100274,2025-12-16 17:15:00,2025-12-17 22:51:10,Low,Network,Live Chat,Customer Operations,Resolved,19.86,29.6,48,No,No,4.0
+HD100683,2025-12-17 09:00:00,2025-12-17 16:32:40,High,Software Issue,Phone,IT Support,Resolved,0.37,7.54,8,No,No,5.0
+HD100751,2025-12-17 09:30:00,,High,Account Access,Email,IT Support,Open,1.53,,8,Yes,No,
+HD100515,2025-12-17 12:15:00,2025-12-17 15:24:22,High,Data Request,Email,IT Support,Resolved,0.45,3.16,8,No,No,5.0
+HD100451,2025-12-17 14:15:00,2025-12-18 09:11:20,Medium,Network,Live Chat,IT Support,Resolved,2.53,18.94,24,No,Yes,3.0
+HD100649,2025-12-17 14:45:00,2025-12-18 02:31:57,Medium,Software Issue,Email,Applications,Resolved,4.26,11.78,24,No,Yes,4.0
+HD100195,2025-12-17 18:30:00,2025-12-18 07:11:51,Medium,Network,Email,Customer Operations,Resolved,10.16,12.7,24,No,Yes,4.0
+HD100503,2025-12-18 09:15:00,2025-12-19 06:35:52,Low,Account Access,Web Portal,IT Support,Resolved,4.89,21.35,48,No,No,5.0
+HD100853,2025-12-18 11:00:00,2025-12-19 02:44:51,Low,Software Issue,Phone,IT Support,Resolved,3.36,15.75,48,No,No,5.0
+HD100200,2025-12-18 11:15:00,2025-12-18 21:28:18,Medium,Data Request,Email,Applications,Resolved,1.71,10.22,24,No,Yes,4.0
+HD100999,2025-12-18 12:30:00,2025-12-19 18:17:20,Low,Software Issue,Web Portal,Customer Operations,Resolved,2.73,29.79,48,No,No,5.0
+HD100337,2025-12-18 16:30:00,2025-12-19 10:56:26,Low,Hardware,Email,Infrastructure,Resolved,2.87,18.44,48,No,No,4.0
+HD100466,2025-12-19 14:30:00,2025-12-20 04:03:47,Medium,Billing,Email,Infrastructure,Resolved,1.95,13.56,24,No,No,5.0
+HD100609,2025-12-19 21:30:00,,Medium,Account Access,Email,Applications,Open,2.78,,24,Yes,No,
+HD100417,2025-12-20 09:30:00,2025-12-21 04:20:46,High,Network,Web Portal,IT Support,Resolved,0.53,18.85,8,Yes,No,5.0
+HD100797,2025-12-20 09:30:00,2025-12-21 21:37:23,Medium,Network,Email,Applications,Resolved,2.55,36.12,24,Yes,No,3.0
+HD100355,2025-12-20 10:45:00,2025-12-21 04:39:08,Medium,Hardware,Live Chat,Customer Operations,Resolved,1.06,17.9,24,No,No,4.0
+HD100064,2025-12-20 15:00:00,2025-12-20 20:22:04,High,Data Request,Web Portal,IT Support,Resolved,0.47,5.37,8,No,No,4.0
+HD100861,2025-12-20 15:30:00,2025-12-21 03:48:17,Medium,Hardware,Web Portal,Infrastructure,Resolved,3.38,12.3,24,No,Yes,4.0
+HD100208,2025-12-20 17:45:00,2025-12-21 03:22:24,Medium,Account Access,Email,Customer Operations,Resolved,3.13,9.62,24,No,No,3.0
+HD100046,2025-12-21 13:45:00,2025-12-21 16:35:56,Critical,Data Request,Email,Customer Operations,Resolved,0.36,2.85,4,No,No,4.0
+HD100404,2025-12-21 14:45:00,2025-12-22 04:59:04,Low,Data Request,Email,IT Support,Resolved,6.3,14.23,48,No,No,5.0
+HD100959,2025-12-21 19:00:00,2025-12-22 04:11:49,High,Account Access,Web Portal,Infrastructure,Resolved,0.81,9.2,8,Yes,No,3.0
+HD100441,2025-12-22 11:45:00,2025-12-23 13:26:59,Low,Software Issue,Email,IT Support,Resolved,3.68,25.7,48,No,No,5.0
+HD100325,2025-12-22 17:15:00,2025-12-23 04:51:22,High,Network,Email,IT Support,Resolved,0.57,11.61,8,Yes,No,3.0
+HD100947,2025-12-22 19:00:00,2025-12-24 00:50:43,Medium,Software Issue,Web Portal,IT Support,Resolved,2.66,29.85,24,Yes,Yes,2.0
+HD100012,2025-12-23 17:30:00,2025-12-24 03:38:49,High,Data Request,Email,Applications,Resolved,0.74,10.15,8,Yes,No,3.0
+HD100894,2025-12-24 09:00:00,2025-12-25 09:44:01,Medium,Hardware,Email,Customer Operations,Resolved,2.14,24.73,24,Yes,No,3.0
+HD100594,2025-12-24 11:30:00,2025-12-24 17:59:35,High,Account Access,Email,IT Support,Resolved,0.96,6.49,8,No,No,4.0
+HD100851,2025-12-24 17:30:00,2025-12-25 13:47:24,Medium,Software Issue,Email,Customer Operations,Resolved,5.64,20.29,24,No,No,5.0
+HD100914,2025-12-24 19:30:00,2025-12-26 07:52:31,Medium,Software Issue,Live Chat,IT Support,Resolved,1.36,36.38,24,Yes,No,5.0
+HD100141,2025-12-25 16:15:00,2025-12-27 20:51:20,Low,Software Issue,Web Portal,Infrastructure,Resolved,3.37,52.61,48,Yes,No,4.0
+HD100555,2025-12-26 11:15:00,2025-12-27 11:27:39,High,Software Issue,Email,Infrastructure,Resolved,0.71,24.21,8,Yes,No,3.0
+HD100772,2025-12-27 12:15:00,2025-12-28 00:50:17,Low,Data Request,Web Portal,Customer Operations,Resolved,3.84,12.59,48,No,No,4.0
+HD100347,2025-12-28 12:30:00,2025-12-30 22:56:54,Low,Billing,Phone,Infrastructure,Resolved,3.41,58.45,48,Yes,No,4.0
+HD100265,2025-12-28 19:30:00,,Medium,Software Issue,Phone,Applications,In Progress,2.02,,24,Yes,No,
+HD100356,2025-12-29 13:15:00,2025-12-30 08:45:51,Low,Software Issue,Phone,Customer Operations,Resolved,4.08,19.51,48,No,No,4.0
+HD100145,2025-12-29 15:45:00,,Medium,Billing,Web Portal,IT Support,Pending,1.03,,24,Yes,No,
+HD100161,2025-12-30 11:00:00,2025-12-31 03:21:45,Medium,Data Request,Web Portal,Customer Operations,Resolved,1.8,16.36,24,No,No,4.0
+HD100691,2025-12-30 13:15:00,2025-12-31 14:36:46,Low,Account Access,Web Portal,Applications,Resolved,5.38,25.36,48,No,No,4.0
+HD100511,2025-12-30 15:45:00,2025-12-31 05:10:52,Medium,Data Request,Web Portal,IT Support,Resolved,1.17,13.43,24,No,No,4.0
+HD100810,2025-12-30 19:30:00,2025-12-31 09:28:26,High,Billing,Web Portal,Infrastructure,Resolved,1.58,13.97,8,Yes,No,4.0
+HD100401,2025-12-31 13:45:00,2026-01-01 04:21:01,Medium,Account Access,Phone,Infrastructure,Resolved,4.66,14.6,24,No,No,5.0
+HD100820,2025-12-31 18:45:00,2026-01-01 05:55:53,Low,Billing,Web Portal,Applications,Resolved,6.7,11.18,48,No,No,4.0
